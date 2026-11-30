@@ -30,10 +30,10 @@
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
-  <!-- Google Fonts : Fraunces + Public Sans + IBM Plex Mono -->
+  <!-- Google Fonts : Lora + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
@@ -75,6 +75,11 @@
       },
       {
         "@type": "Organization",
+        "name": "Oasis Coliving",
+        "url": "https://histoire.community/27-qui-veut-habiter-avec-moi-thomas-niram-oasis-coliving/"
+      },
+      {
+        "@type": "Organization",
         "name": "cohabitat.cc",
         "url": "https://cohabitat.cc"
       }
@@ -87,12 +92,12 @@
 
   <a href="#contenu-principal" class="skip-link" data-fr="Passer au contenu principal" data-en="Skip to main content">Passer au contenu principal</a>
 
-  <!-- Bandeau technique supérieur -->
-  <div class="tech-bar" role="region" aria-label="Métadonnées de l'événement">
+  <!-- Bandeau d'accueil doux -->
+  <div class="tech-bar" role="region" aria-label="Informations clés de l'événement">
     <div class="tech-bar-inner">
-      <span><strong>45°30′N 73°34′W</strong> — MONTRÉAL, QUÉBEC + EN LIGNE</span>
-      <span data-fr="PROJET DE FORUM // <strong>PRINTEMPS 2027</strong>" data-en="PROPOSED FORUM // <strong>SPRING 2027</strong>">PROJET DE FORUM // <strong>PRINTEMPS 2027</strong></span>
-      <span data-fr="DÉMARCHE BILINGUE : <strong>FRANÇAIS &amp; ANGLAIS</strong>" data-en="BILINGUAL INITIATIVE: <strong>FRENCH &amp; ENGLISH</strong>">DÉMARCHE BILINGUE : <strong>FRANÇAIS &amp; ANGLAIS</strong></span>
+      <span data-fr="<strong>Montréal &amp; en ligne</strong> · Printemps 2027" data-en="<strong>Montreal &amp; online</strong> · Spring 2027"><strong>Montréal &amp; en ligne</strong> · Printemps 2027</span>
+      <span aria-hidden="true">·</span>
+      <span data-fr="Une démarche collective et bilingue (français &amp; anglais)" data-en="A collective, bilingual initiative (French &amp; English)">Une démarche collective et bilingue (français &amp; anglais)</span>
     </div>
   </div>
 
@@ -107,17 +112,9 @@
         </div>
         <div class="brand-text">
           <span class="brand-title" data-fr="Forum Habiter Ensemble" data-en="Living Together Forum">Forum Habiter Ensemble</span>
-          <span class="brand-sub" data-fr="COLIVING • HABITAT PARTAGÉ • COMMUNAUTÉS" data-en="COLIVING • SHARED HOUSING • COMMUNITIES">COLIVING • HABITAT PARTAGÉ • COMMUNAUTÉS</span>
+          <span class="brand-sub" data-fr="Habitat partagé · Coliving · Communautés" data-en="Shared housing · Coliving · Communities">Habitat partagé · Coliving · Communautés</span>
         </div>
       </a>
-
-      <!-- Motif architectural montréalais -->
-      <div class="mtl-stair-motif" aria-hidden="true">
-        <svg class="stair-icon" width="40" height="33" aria-hidden="true">
-          <use href="assets/icons.svg#icon-stair"></use>
-        </svg>
-        <span>MONTRÉAL<br>2027</span>
-      </div>
 
       <div class="header-controls">
         <div class="lang-switch" role="group" aria-label="Sélection de langue / Language selector">
@@ -131,12 +128,12 @@
 
         <nav id="nav-menu" class="nav-menu" hidden aria-label="Navigation principale">
           <ul class="nav-links">
-            <li><a href="#pourquoi" data-fr="Pourquoi ce forum ?" data-en="Why This Forum?">Pourquoi ce forum ?</a></li>
-            <li><a href="#ambition" data-fr="Notre ambition" data-en="Our Ambition">Notre ambition</a></li>
+            <li><a href="#constats" data-fr="Les chiffres" data-en="The Data">Les chiffres</a></li>
+            <li><a href="#pourquoi" data-fr="Pourquoi ?" data-en="Why?">Pourquoi ?</a></li>
             <li><a href="#definition" data-fr="Habitat partagé" data-en="Shared Housing">Habitat partagé</a></li>
-            <li><a href="#pistes" data-fr="Pistes de réflexion" data-en="Themes">Pistes de réflexion</a></li>
+            <li><a href="#pistes" data-fr="Thématiques" data-en="Themes">Thématiques</a></li>
           </ul>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScC3bzdExyLqFl7yCNSpQvRmz5WL_TJ1ysKrieBtQ_Z8rOYjg/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" data-fr="Remplir le formulaire →" data-en="Fill Out Form →">Remplir le formulaire →</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScC3bzdExyLqFl7yCNSpQvRmz5WL_TJ1ysKrieBtQ_Z8rOYjg/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" data-fr="Manifester son intérêt →" data-en="Express Interest →">Manifester son intérêt →</a>
         </nav>
       </div>
     </div>
@@ -144,49 +141,129 @@
 
   <main id="contenu-principal" class="shell">
 
-    <!-- 1. HERO : Titre, accroche, printemps 2027 à Montréal & appel à l'action -->
+    <!-- 1. HERO : Accroche humaine, printemps 2027 à Montréal & emplacement photo -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-top-grid hero-top-grid--single">
+      <div class="hero-top-grid">
         <div class="hero-editorial">
-          <div>
-            <div class="hero-kicker" data-fr="ÉVÉNEMENT EN PRÉPARATION // MONTRÉAL, PRINTEMPS 2027" data-en="UPCOMING INITIATIVE // MONTREAL, SPRING 2027">
-              ÉVÉNEMENT EN PRÉPARATION // MONTRÉAL, PRINTEMPS 2027
-            </div>
-
-            <h1 id="hero-title" data-fr="Forum Habiter <em>Ensemble</em>" data-en="Living <em>Together</em> Forum">
-              Forum Habiter <em>Ensemble</em>
-            </h1>
-
-            <p class="hero-subtitle" data-fr="Et si nous unissions nos forces pour faire avancer l'habitat partagé au Québec ?" data-en="What if we joined forces to advance shared housing in Quebec?">
-              Et si nous unissions nos forces pour faire avancer l'habitat partagé au Québec ?
-            </p>
-
-            <p class="hero-description" data-fr="Nous préparons un espace de rencontre et de réflexion collective envisagé au printemps 2027 à Montréal, réunissant principalement des professionnel·les et des acteurs institutionnels concernés par l'<button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;habitat-partage&quot; interestfor=&quot;glossaire-habitat-partage&quot;>habitat partagé</button>, en dialogue avec les porteur·euses de projet et les futur·es cohabitant·es." data-en="We are preparing a gathering and collective reflection space envisioned for Spring 2027 in Montreal, bringing together professionals and institutional actors concerned with <button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;habitat-partage&quot; interestfor=&quot;glossaire-habitat-partage&quot;>shared housing</button>, in dialogue with project builders and future cohabitants.">
-              Nous préparons un espace de rencontre et de réflexion collective envisagé au printemps 2027 à Montréal, réunissant principalement des professionnel·les et des acteurs institutionnels concernés par l'<button type="button" class="terme-glossaire" data-terme="habitat-partage" interestfor="glossaire-habitat-partage">habitat partagé</button>, en dialogue avec les porteur·euses de projet et les futur·es cohabitant·es.
-            </p>
+          <div class="hero-kicker" data-fr="Événement en préparation · Montréal, printemps 2027" data-en="Upcoming gathering · Montreal, Spring 2027">
+            Événement en préparation · Montréal, printemps 2027
           </div>
 
-          <div class="hero-actions">
+          <h1 id="hero-title" data-fr="Forum Habiter <em>Ensemble</em>" data-en="Living <em>Together</em> Forum">
+            Forum Habiter <em>Ensemble</em>
+          </h1>
+
+          <p class="hero-subtitle" data-fr="Et si nous unissions nos forces pour faire avancer l'habitat partagé au Québec ?" data-en="What if we joined forces to advance shared housing in Quebec?">
+            Et si nous unissions nos forces pour faire avancer l'habitat partagé au Québec ?
+          </p>
+
+          <p class="hero-description" data-fr="Nous préparons un espace de rencontre et de réflexion collective au printemps 2027 à Montréal. Notre but : réunir les professionnel·les et les institutions concernés par l'<button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;habitat-partage&quot; interestfor=&quot;glossaire-habitat-partage&quot;>habitat partagé</button> en dialogue direct avec les porteur·euses de projet et les personnes qui souhaitent vivre en communauté." data-en="We are preparing a gathering and collective reflection space in Montreal in Spring 2027. Our goal: bring together professionals and institutional actors concerned with <button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;habitat-partage&quot; interestfor=&quot;glossaire-habitat-partage&quot;>shared housing</button> in direct dialogue with project builders and people who want to live in community.">
+            Nous préparons un espace de rencontre et de réflexion collective au printemps 2027 à Montréal. Notre but : réunir les professionnel·les et les institutions concernés par l'<button type="button" class="terme-glossaire" data-terme="habitat-partage" interestfor="glossaire-habitat-partage">habitat partagé</button> en dialogue direct avec les porteur·euses de projet et les personnes qui souhaitent vivre en communauté.
+          </p>
+
+          <div class="hero-cta-box">
             <a href="https://docs.google.com/forms/d/e/1FAIpQLScC3bzdExyLqFl7yCNSpQvRmz5WL_TJ1ysKrieBtQ_Z8rOYjg/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" data-fr="Remplir le formulaire d'intérêt (3 min) →" data-en="Fill Out the Interest Form (3 min) →">Remplir le formulaire d'intérêt (3 min) →</a>
+            <p class="hero-cta-note" data-fr="Ouvert aux professionnel·les, institutions, porteur·euses de projet et futur·es cohabitant·es · Bilingue FR / EN" data-en="Open to professionals, institutions, project builders, and future cohabitants · Bilingual FR / EN">
+              Ouvert aux professionnel·les, institutions, porteur·euses de projet et futur·es cohabitant·es · Bilingue FR / EN
+            </p>
           </div>
         </div>
+
+        <!-- Photo principale (Hero) -->
+        <figure class="photo-card">
+          <img src="assets/images/photo-hero-repas-partage.jpg" alt="Voisins de toutes générations partageant un repas chaleureux autour d'une grande table en bois dans une salle à manger commune lumineuse" class="photo-card__img" width="1200" height="896" fetchpriority="high">
+          <figcaption data-fr="L'habitat partagé : des milieux de vie humains, multigénérationnels et ancrés dans le quartier." data-en="Shared housing: human, multigenerational living environments rooted in the neighbourhood.">
+            L'habitat partagé : des milieux de vie humains, multigénérationnels et ancrés dans le quartier.
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- 2. POURQUOI CE FORUM ? — Origine, constats et défis -->
+    <!-- 2. POURQUOI MAINTENANT ? — Données canadiennes sourcées -->
+    <section id="constats" class="chapter chapter--warm" aria-labelledby="ch-data-title">
+      <div class="chapter-grid chapter-grid--stack">
+        <div class="chapter-header-wide">
+          <span class="chapter-num" data-fr="Pourquoi maintenant ?" data-en="Why Now?">Pourquoi maintenant ?</span>
+          <h2 id="ch-data-title" class="chapter-title" data-fr="Un besoin humain réel — et un levier concret pour nos villes" data-en="A Real Human Need—and a Concrete Lever for Our Cities">Un besoin humain réel — et un levier concret pour nos villes</h2>
+          <p class="chapter-lead" data-fr="Derrière les enjeux techniques et réglementaires se trouve une réalité simple : nos façons d'habiter ne suivent plus l'évolution de nos vies. Les données canadiennes montrent une demande grandissante pour des milieux de vie plus humains, abordables et connectés." data-en="Behind the technical and regulatory questions lies a simple truth: the way we build housing no longer reflects how we live. Canadian data shows a growing demand for more human, affordable, and connected places to call home.">
+            Derrière les enjeux techniques et réglementaires se trouve une réalité simple : nos façons d'habiter ne suivent plus l'évolution de nos vies. Les données canadiennes montrent une demande grandissante pour des milieux de vie plus humains, abordables et connectés.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div>
+              <p class="stat-value">29 %</p>
+              <p class="stat-text" data-fr="des ménages canadiens ne comptent qu'une seule personne — désormais le type de ménage le plus courant au Canada (29,3 %)." data-en="of Canadian households are one-person households—now the most common household type in Canada (29.3%).">
+                des ménages canadiens ne comptent qu'une seule personne — désormais le type de ménage le plus courant au Canada (29,3 %).
+              </p>
+            </div>
+            <div class="stat-source" data-fr="Source : <a href=&quot;https://www.statcan.gc.ca/o1/fr/plus/1908-vivre-en-solo&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Statistique Canada — Recensement de 2021 ↗</a>" data-en="Source: <a href=&quot;https://www.statcan.gc.ca/o1/en/plus/1908-living-solo&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Statistics Canada — 2021 Census ↗</a>">
+              Source : <a href="https://www.statcan.gc.ca/o1/fr/plus/1908-vivre-en-solo" target="_blank" rel="noopener noreferrer">Statistique Canada — Recensement de 2021 ↗</a>
+            </div>
+          </article>
+
+          <article class="stat-card stat-card--sage">
+            <div>
+              <p class="stat-value">74 % &amp; 64 %</p>
+              <p class="stat-text" data-fr="<strong>74 %</strong> des Canadien·nes de 18 à 34 ans disent manquer d'un sentiment de communauté, et <strong>64 %</strong> des 25 à 54 ans ressentent un manque d'appartenance." data-en="<strong>74%</strong> of Canadians aged 18 to 34 say they lack a sense of community, and <strong>64%</strong> of those aged 25 to 54 feel a lack of belonging.">
+                <strong>74 %</strong> des Canadien·nes de 18 à 34 ans disent manquer d'un sentiment de communauté, et <strong>64 %</strong> des 25 à 54 ans ressentent un manque d'appartenance.
+              </p>
+            </div>
+            <div class="stat-source" data-fr="Source : <a href=&quot;https://ymca.ca/en/news-stories/press-release/belonging-remains-out-of-reach-for-many-canadians-despite-strong-demand-for-connection&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>YMCA Canada — Connections Snapshot (Angus Reid) ↗</a>" data-en="Source: <a href=&quot;https://ymca.ca/en/news-stories/press-release/belonging-remains-out-of-reach-for-many-canadians-despite-strong-demand-for-connection&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>YMCA Canada — Connections Snapshot (Angus Reid) ↗</a>">
+              Source : <a href="https://ymca.ca/en/news-stories/press-release/belonging-remains-out-of-reach-for-many-canadians-despite-strong-demand-for-connection" target="_blank" rel="noopener noreferrer">YMCA Canada — Connections Snapshot (Angus Reid) ↗</a>
+            </div>
+          </article>
+
+          <article class="stat-card stat-card--sage">
+            <div>
+              <p class="stat-value" data-fr="1 sur 2" data-en="1 in 2">1 sur 2</p>
+              <p class="stat-text" data-fr="Canadien·ne de 18 à 24 ans se dit intéressé·e par le logement coopératif ou sans but lucratif comme avenue d'habitation." data-en="Canadians aged 18 to 24 say they are interested in cooperative or non-profit housing as a living option.">
+                Canadien·ne de 18 à 24 ans se dit intéressé·e par le logement coopératif ou sans but lucratif comme avenue d'habitation.
+              </p>
+            </div>
+            <div class="stat-source" data-fr="Source : <a href=&quot;https://fhcc.coop/a-propos-des-cooperatives-dhabitation/recherche/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Fédération de l'habitation coopérative du Canada (FHCC) ↗</a>" data-en="Source: <a href=&quot;https://chfcanada.coop/about-housing-co-ops/research/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Co-operative Housing Federation of Canada (CHF Canada) ↗</a>">
+              Source : <a href="https://fhcc.coop/a-propos-des-cooperatives-dhabitation/recherche/" target="_blank" rel="noopener noreferrer">Fédération de l'habitation coopérative du Canada (FHCC) ↗</a>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div>
+              <p class="stat-value">64 %</p>
+              <p class="stat-text" data-fr="des Canadien·nes souhaitent davantage d'espaces communautaires (« tiers-lieux ») dans leur milieu de vie pour renforcer les liens sociaux." data-en="of Canadians wish there were more community spaces (“third places”) in their neighbourhoods to build social connection.">
+                des Canadien·nes souhaitent davantage d'espaces communautaires (« tiers-lieux ») dans leur milieu de vie pour renforcer les liens sociaux.
+              </p>
+            </div>
+            <div class="stat-source" data-fr="Source : <a href=&quot;https://www.ymcagta.org/news/YMCA-Connections-Snapshot-survey-results-reveal-Canadians-seek-social-connections&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>YMCA — Sondage sur les connexions sociales ↗</a>" data-en="Source: <a href=&quot;https://www.ymcagta.org/news/YMCA-Connections-Snapshot-survey-results-reveal-Canadians-seek-social-connections&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>YMCA — Connections Snapshot Survey ↗</a>">
+              Source : <a href="https://www.ymcagta.org/news/YMCA-Connections-Snapshot-survey-results-reveal-Canadians-seek-social-connections" target="_blank" rel="noopener noreferrer">YMCA — Sondage sur les connexions sociales ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <aside class="choice-callout" aria-labelledby="choice-callout-title">
+          <span class="choice-callout__eyebrow" data-fr="Changer de regard" data-en="A Shift in Perspective">Changer de regard</span>
+          <h3 id="choice-callout-title" data-fr="Un choix de vie, pas un plan B" data-en="A life choice, not a fallback">Un choix de vie, pas un plan B</h3>
+          <p data-fr="Pendant la majeure partie de l'histoire, les humains ont vécu en familles élargies et en communautés. Le logement individuel comme symbole de réussite est une idée récente. L'habitat partagé n'est pas réservé aux étudiant·es, aux aîné·es ou aux budgets serrés. De plus en plus de personnes le choisissent pour le sentiment d'appartenance, l'entraide communautaire et une bien meilleure qualité de vie. En nous rassemblant, nous sommes aussi mieux outillé·es pour faire face à l'avenir incertain des changements climatiques." data-en="For most of history, people lived in extended families and communities. The solo home as the symbol of success is a recent idea. Shared living isn't only for students, seniors or tight budgets. More and more people choose it for belonging, community support and a much better quality of life. When we come together we are also better equipped to deal with the uncertain future of global warming.">
+            Pendant la majeure partie de l'histoire, les humains ont vécu en familles élargies et en communautés. Le logement individuel comme symbole de réussite est une idée récente. L'habitat partagé n'est pas réservé aux étudiant·es, aux aîné·es ou aux budgets serrés. De plus en plus de personnes le choisissent pour le sentiment d'appartenance, l'entraide communautaire et une bien meilleure qualité de vie. En nous rassemblant, nous sommes aussi mieux outillé·es pour faire face à l'avenir incertain des changements climatiques.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. POURQUOI CE FORUM ? — Origine, constats et défis -->
     <section id="pourquoi" class="chapter" aria-labelledby="ch01-title">
       <div class="chapter-grid">
         <aside class="chapter-rail">
           <div class="chapter-rail-sticky">
-            <span class="chapter-num">01 / MOTIVATION</span>
+            <span class="chapter-num" data-fr="Origine" data-en="Origin">Origine</span>
             <h2 id="ch01-title" class="chapter-title" data-fr="Pourquoi ce forum ?" data-en="Why This Forum?">Pourquoi ce forum ?</h2>
-            <p class="chapter-lead" data-fr="Un constat partagé sur le terrain : des projets porteurs existent, mais se heurtent aux mêmes freins structurels." data-en="A shared observation from the field: promising initiatives exist, yet repeatedly hit the same structural roadblocks.">
-              Un constat partagé sur le terrain : des projets porteurs existent, mais se heurtent aux mêmes freins structurels.
+            <p class="chapter-lead" data-fr="Des projets porteurs existent déjà sur le terrain, mais ils se heurtent isolément aux mêmes freins structurels." data-en="Promising initiatives already exist on the ground, yet they repeatedly hit the same structural roadblocks in isolation.">
+              Des projets porteurs existent déjà sur le terrain, mais ils se heurtent isolément aux mêmes freins structurels.
             </p>
           </div>
         </aside>
 
-        <div class="chapter-body chapter-body--flush">
+        <div class="chapter-body">
           <div class="manifesto-lead">
             <blockquote class="manifesto-quote" data-fr="« Partout au Québec, des personnes et des organisations cherchent à développer des habitats fondés sur le partage et la vie communautaire — mais elles se heurtent isolément aux mêmes défis juridiques, réglementaires, financiers et organisationnels. »" data-en="“Across Quebec, individuals and organizations are working to build housing rooted in sharing and community life—yet they face the same legal, regulatory, financial, and organizational hurdles in isolation.”">
               « Partout au Québec, des personnes et des organisations cherchent à développer des habitats fondés sur le partage et la vie communautaire — mais elles se heurtent isolément aux mêmes défis juridiques, réglementaires, financiers et organisationnels. »
@@ -199,12 +276,55 @@
       </div>
     </section>
 
-    <!-- 3. NOTRE AMBITION — Faire reconnaître l'habitat partagé -->
+    <!-- 4. QU'EST-CE QUE L'HABITAT PARTAGÉ ? + Emplacements photos -->
+    <section id="definition" class="chapter chapter--warm" aria-labelledby="ch03-title">
+      <div class="chapter-grid">
+        <aside class="chapter-rail">
+          <div class="chapter-rail-sticky">
+            <span class="chapter-num" data-fr="Définition" data-en="Definition">Définition</span>
+            <h2 id="ch03-title" class="chapter-title" data-fr="Qu'est-ce que l'habitat partagé ?" data-en="What Is Shared Housing?">Qu'est-ce que l'habitat partagé ?</h2>
+            <p class="chapter-lead" data-fr="Une approche ouverte à la diversité des statuts juridiques et des modèles économiques, centrée sur le vivre-ensemble." data-en="An approach open to diverse legal statuses and economic models, centered on living well together.">
+              Une approche ouverte à la diversité des statuts juridiques et des modèles économiques, centrée sur le vivre-ensemble.
+            </p>
+          </div>
+        </aside>
+
+        <div class="chapter-body">
+          <div class="manifesto-lead">
+            <p class="manifesto-sub" style="margin-top: 0; font-size: 1.08rem; color: var(--ink);" data-fr="Par « <strong>habitat partagé</strong> », nous entendons des formes d'habitation fondées sur une volonté intentionnelle de vivre en communauté, en partageant des espaces, des ressources et une certaine vie collective." data-en="By “<strong>shared housing</strong>”, we mean forms of housing founded on an intentional desire to live in community, sharing spaces, resources, and a degree of collective life.">
+              Par « <strong>habitat partagé</strong> », nous entendons des formes d'habitation fondées sur une volonté intentionnelle de vivre en communauté, en partageant des espaces, des ressources et une certaine vie collective.
+            </p>
+            <p class="manifesto-sub" data-fr="Cela inclut notamment la <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;colocation-intentionnelle&quot; interestfor=&quot;glossaire-colocation-intentionnelle&quot;>colocation intentionnelle (coliving)</button></strong>, le <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;cohabitat&quot; interestfor=&quot;glossaire-cohabitat&quot;>cohabitat (cohousing)</button></strong> et les <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;communaute-intentionnelle&quot; interestfor=&quot;glossaire-communaute-intentionnelle&quot;>communautés intentionnelles</button></strong>, qu'ils soient privés, coopératifs ou à but non lucratif. Ce qui les distingue des formes d'habitation traditionnelles n'est pas leur statut juridique ou leur modèle économique, mais l'importance accordée au vivre-ensemble et à la construction d'une véritable communauté." data-en="This includes <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;colocation-intentionnelle&quot; interestfor=&quot;glossaire-colocation-intentionnelle&quot;>coliving</button></strong>, <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;cohabitat&quot; interestfor=&quot;glossaire-cohabitat&quot;>cohousing</button></strong>, and <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;communaute-intentionnelle&quot; interestfor=&quot;glossaire-communaute-intentionnelle&quot;>intentional communities</button></strong>, whether private, cooperative, or non-profit. What sets them apart from traditional housing is not their legal status or economic model, but the importance placed on living together and building a genuine community.">
+              Cela inclut notamment la <strong><button type="button" class="terme-glossaire" data-terme="colocation-intentionnelle" interestfor="glossaire-colocation-intentionnelle">colocation intentionnelle (coliving)</button></strong>, le <strong><button type="button" class="terme-glossaire" data-terme="cohabitat" interestfor="glossaire-cohabitat">cohabitat (cohousing)</button></strong> et les <strong><button type="button" class="terme-glossaire" data-terme="communaute-intentionnelle" interestfor="glossaire-communaute-intentionnelle">communautés intentionnelles</button></strong>, qu'ils soient privés, coopératifs ou à but non lucratif. Ce qui les distingue des formes d'habitation traditionnelles n'est pas leur statut juridique ou leur modèle économique, mais l'importance accordée au vivre-ensemble et à la construction d'une véritable communauté.
+            </p>
+          </div>
+
+          <!-- Bandeau photos (Vie communautaire & Espaces partagés) -->
+          <div class="photo-strip">
+            <figure class="photo-card photo-card--wide">
+              <img src="assets/images/photo-vie-multigenerationnelle.jpg" alt="Cour intérieure verdoyante d'un milieu de vie partagé montréalais où jeunes adultes, familles et aînés jardinent et discutent ensemble" class="photo-card__img" width="1200" height="670" loading="lazy">
+              <figcaption data-fr="Entraide quotidienne et liens de voisinage choisis." data-en="Everyday mutual support and chosen neighbourhood ties.">
+                Entraide quotidienne et liens de voisinage choisis.
+              </figcaption>
+            </figure>
+
+            <figure class="photo-card photo-card--wide">
+              <img src="assets/images/photo-espaces-communs.jpg" alt="Salon commun et bibliothèque lumineux en bois avec plantes et résidents discutant autour d'un café" class="photo-card__img" width="1200" height="670" loading="lazy">
+              <figcaption data-fr="Des espaces mutualisés qui enrichissent la qualité de vie sans agrandir l'empreinte au sol." data-en="Shared spaces that enrich quality of life without expanding our footprint.">
+                Des espaces mutualisés qui enrichissent la qualité de vie sans agrandir l'empreinte au sol.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NOTRE AMBITION — Faire reconnaître l'habitat partagé -->
     <section id="ambition" class="chapter" aria-labelledby="ch02-title">
       <div class="chapter-grid">
         <aside class="chapter-rail">
           <div class="chapter-rail-sticky">
-            <span class="chapter-num">02 / AMBITION</span>
+            <span class="chapter-num" data-fr="Ambition" data-en="Ambition">Ambition</span>
             <h2 id="ch02-title" class="chapter-title" data-fr="Notre ambition" data-en="Our Ambition">Notre ambition</h2>
             <p class="chapter-lead" data-fr="Faire reconnaître l'habitat partagé comme une option d'habitation crédible, accessible et à part entière au Québec." data-en="Establishing shared housing as a credible, accessible, full-fledged housing option in Quebec.">
               Faire reconnaître l'habitat partagé comme une option d'habitation crédible, accessible et à part entière au Québec.
@@ -212,26 +332,26 @@
           </div>
         </aside>
 
-        <div class="chapter-body chapter-body--flush">
+        <div class="chapter-body">
           <div class="matrix-4">
             <article class="matrix-cell">
               <div>
-                <div class="cell-index">AMBITION 01</div>
+                <div class="cell-index" data-fr="Ambition 01" data-en="Ambition 01">Ambition 01</div>
                 <div class="cell-head">
                   <span class="riso-badge riso-badge--terracotta" aria-hidden="true">
                     <svg class="riso-icon" width="24" height="24" aria-hidden="true"><use href="assets/icons.svg#icon-institutions"></use></svg>
                   </span>
                   <h3 data-fr="Réunir professionnel·les et institutions" data-en="Convene Professionals &amp; Institutions">Réunir professionnel·les et institutions</h3>
                 </div>
-                <p data-fr="Mobiliser principalement des municipalités, urbanistes, notaires, juristes, institutions financières, assureurs, acteurs de l'immobilier et du logement communautaire concernés par ces enjeux." data-en="Engage municipalities, urban planners, notaries, legal experts, financial institutions, insurers, and real estate and community housing actors concerned with these issues.">
-                  Mobiliser principalement des municipalités, urbanistes, notaires, juristes, institutions financières, assureurs, acteurs de l'immobilier et du logement communautaire concernés par ces enjeux.
+                <p data-fr="Mobiliser des municipalités, urbanistes, notaires, juristes, institutions financières, assureurs, acteurs de l'immobilier et du logement communautaire concernés par ces enjeux." data-en="Engage municipalities, urban planners, notaries, legal experts, financial institutions, insurers, and real estate and community housing actors concerned with these issues.">
+                  Mobiliser des municipalités, urbanistes, notaires, juristes, institutions financières, assureurs, acteurs de l'immobilier et du logement communautaire concernés par ces enjeux.
                 </p>
               </div>
             </article>
 
             <article class="matrix-cell">
               <div>
-                <div class="cell-index">AMBITION 02</div>
+                <div class="cell-index" data-fr="Ambition 02" data-en="Ambition 02">Ambition 02</div>
                 <div class="cell-head">
                   <span class="riso-badge riso-badge--ruelle" aria-hidden="true">
                     <svg class="riso-icon" width="24" height="24" aria-hidden="true"><use href="assets/icons.svg#icon-dialogue"></use></svg>
@@ -248,38 +368,12 @@
       </div>
     </section>
 
-    <!-- 4. QU'EST-CE QUE L'HABITAT PARTAGÉ ? — Courte définition -->
-    <section id="definition" class="chapter" aria-labelledby="ch03-title">
+    <!-- 6. QUELQUES PISTES DE RÉFLEXION — Quatre grandes thématiques -->
+    <section id="pistes" class="chapter chapter--warm" aria-labelledby="ch04-title">
       <div class="chapter-grid">
         <aside class="chapter-rail">
           <div class="chapter-rail-sticky">
-            <span class="chapter-num">03 / PÉRIMÈTRE</span>
-            <h2 id="ch03-title" class="chapter-title" data-fr="Qu'est-ce que l'habitat partagé ?" data-en="What Is Shared Housing?">Qu'est-ce que l'habitat partagé ?</h2>
-            <p class="chapter-lead" data-fr="Une approche ouverte à la diversité des statuts juridiques et des modèles économiques." data-en="An approach open to diverse legal statuses and economic models.">
-              Une approche ouverte à la diversité des statuts juridiques et des modèles économiques.
-            </p>
-          </div>
-        </aside>
-
-        <div class="chapter-body chapter-body--flush">
-          <div class="manifesto-lead">
-            <p class="manifesto-sub" style="margin-top: 0; font-size: 1.08rem; color: var(--ink);" data-fr="Par « <strong>habitat partagé</strong> », nous entendons des formes d'habitation fondées sur une volonté intentionnelle de vivre en communauté, en partageant des espaces, des ressources et une certaine vie collective." data-en="By “<strong>shared housing</strong>”, we mean forms of housing founded on an intentional desire to live in community, sharing spaces, resources, and a degree of collective life.">
-              Par « <strong>habitat partagé</strong> », nous entendons des formes d'habitation fondées sur une volonté intentionnelle de vivre en communauté, en partageant des espaces, des ressources et une certaine vie collective.
-            </p>
-            <p class="manifesto-sub" data-fr="Cela inclut notamment la <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;colocation-intentionnelle&quot; interestfor=&quot;glossaire-colocation-intentionnelle&quot;>colocation intentionnelle (coliving)</button></strong>, le <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;cohabitat&quot; interestfor=&quot;glossaire-cohabitat&quot;>cohabitat (cohousing)</button></strong> et les <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;communaute-intentionnelle&quot; interestfor=&quot;glossaire-communaute-intentionnelle&quot;>communautés intentionnelles</button></strong>, qu'ils soient privés, coopératifs ou à but non lucratif. Ce qui les distingue des formes d'habitation traditionnelles n'est pas leur statut juridique ou leur modèle économique, mais l'importance accordée au vivre-ensemble et à la construction d'une véritable communauté." data-en="This includes <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;colocation-intentionnelle&quot; interestfor=&quot;glossaire-colocation-intentionnelle&quot;>coliving</button></strong>, <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;cohabitat&quot; interestfor=&quot;glossaire-cohabitat&quot;>cohousing</button></strong>, and <strong><button type=&quot;button&quot; class=&quot;terme-glossaire&quot; data-terme=&quot;communaute-intentionnelle&quot; interestfor=&quot;glossaire-communaute-intentionnelle&quot;>intentional communities</button></strong>, whether private, cooperative, or non-profit. What sets them apart from traditional housing is not their legal status or economic model, but the importance placed on living together and building a genuine community.">
-              Cela inclut notamment la <strong><button type="button" class="terme-glossaire" data-terme="colocation-intentionnelle" interestfor="glossaire-colocation-intentionnelle">colocation intentionnelle (coliving)</button></strong>, le <strong><button type="button" class="terme-glossaire" data-terme="cohabitat" interestfor="glossaire-cohabitat">cohabitat (cohousing)</button></strong> et les <strong><button type="button" class="terme-glossaire" data-terme="communaute-intentionnelle" interestfor="glossaire-communaute-intentionnelle">communautés intentionnelles</button></strong>, qu'ils soient privés, coopératifs ou à but non lucratif. Ce qui les distingue des formes d'habitation traditionnelles n'est pas leur statut juridique ou leur modèle économique, mais l'importance accordée au vivre-ensemble et à la construction d'une véritable communauté.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. QUELQUES PISTES DE RÉFLEXION — Quatre grandes thématiques -->
-    <section id="pistes" class="chapter" aria-labelledby="ch04-title">
-      <div class="chapter-grid">
-        <aside class="chapter-rail">
-          <div class="chapter-rail-sticky">
-            <span class="chapter-num">04 / PISTES DE RÉFLEXION</span>
+            <span class="chapter-num" data-fr="Thématiques" data-en="Themes">Thématiques</span>
             <h2 id="ch04-title" class="chapter-title" data-fr="Quelques pistes à explorer ensemble" data-en="Themes to Explore Together">Quelques pistes à explorer ensemble</h2>
             <p class="chapter-lead" data-fr="Le programme reste volontairement ouvert à ce stade : ces thématiques serviront de point de départ selon les intérêts recueillis." data-en="The agenda remains intentionally open at this stage: these themes serve as a starting point shaped by your input.">
               Le programme reste volontairement ouvert à ce stade : ces thématiques serviront de point de départ selon les intérêts recueillis.
@@ -287,11 +381,11 @@
           </div>
         </aside>
 
-        <div class="chapter-body chapter-body--flush">
+        <div class="chapter-body">
           <div class="matrix-4">
             <article class="matrix-cell">
               <div>
-                <div class="cell-index">THÉMATIQUE 01</div>
+                <div class="cell-index" data-fr="Thématique 01" data-en="Theme 01">Thématique 01</div>
                 <div class="cell-head">
                   <span class="riso-badge riso-badge--terracotta" aria-hidden="true">
                     <svg class="riso-icon" width="24" height="24" aria-hidden="true"><use href="assets/icons.svg#icon-zoning"></use></svg>
@@ -306,7 +400,7 @@
 
             <article class="matrix-cell">
               <div>
-                <div class="cell-index">THÉMATIQUE 02</div>
+                <div class="cell-index" data-fr="Thématique 02" data-en="Theme 02">Thématique 02</div>
                 <div class="cell-head">
                   <span class="riso-badge riso-badge--ruelle" aria-hidden="true">
                     <svg class="riso-icon" width="24" height="24" aria-hidden="true"><use href="assets/icons.svg#icon-dialogue"></use></svg>
@@ -321,7 +415,7 @@
 
             <article class="matrix-cell">
               <div>
-                <div class="cell-index">THÉMATIQUE 03</div>
+                <div class="cell-index" data-fr="Thématique 03" data-en="Theme 03">Thématique 03</div>
                 <div class="cell-head">
                   <span class="riso-badge riso-badge--ruelle" aria-hidden="true">
                     <svg class="riso-icon" width="24" height="24" aria-hidden="true"><use href="assets/icons.svg#icon-finance"></use></svg>
@@ -336,7 +430,7 @@
 
             <article class="matrix-cell">
               <div>
-                <div class="cell-index">THÉMATIQUE 04</div>
+                <div class="cell-index" data-fr="Thématique 04" data-en="Theme 04">Thématique 04</div>
                 <div class="cell-head">
                   <span class="riso-badge riso-badge--yellow" aria-hidden="true">
                     <svg class="riso-icon" width="24" height="24" aria-hidden="true"><use href="assets/icons.svg#icon-blueprint"></use></svg>
@@ -353,50 +447,31 @@
       </div>
     </section>
 
-    <!-- 6. OBJECTIFS DE DÉVELOPPEMENT DURABLE (ONU) -->
+    <!-- 7. OBJECTIFS DE DÉVELOPPEMENT DURABLE (ONU) -->
     <section id="odd" class="chapter" aria-labelledby="ch05-odd-title">
       <div class="chapter-grid">
         <aside class="chapter-rail">
           <div class="chapter-rail-sticky">
-            <span class="chapter-num" data-fr="05 / DÉVELOPPEMENT DURABLE" data-en="05 / SUSTAINABLE DEVELOPMENT">05 / DÉVELOPPEMENT DURABLE</span>
+            <span class="chapter-num" data-fr="Développement durable" data-en="Sustainable Development">Développement durable</span>
             <h2 id="ch05-odd-title" class="chapter-title" data-fr="Lien avec les objectifs de développement durable de l'ONU" data-en="Alignment with the UN Sustainable Development Goals">Lien avec les objectifs de développement durable de l'ONU</h2>
-            <p class="chapter-lead" data-fr="Le Forum Habiter Ensemble s'inscrit directement dans le Programme de développement durable à l'horizon 2030 des Nations Unies (ODD 4, 10, 11, 16 et 17)." data-en="The Living Together Forum directly aligns with the United Nations 2030 Agenda for Sustainable Development (SDGs 4, 10, 11, 16, and 17).">
-              Le Forum Habiter Ensemble s'inscrit directement dans le Programme de développement durable à l'horizon 2030 des Nations Unies (ODD 4, 10, 11, 16 et 17).
+            <p class="chapter-lead" data-fr="Le Forum Habiter Ensemble s'inscrit directement dans le Programme de développement durable à l'horizon 2030 des Nations Unies (ODD 11 et 17)." data-en="The Living Together Forum directly aligns with the United Nations 2030 Agenda for Sustainable Development (SDGs 11 and 17).">
+              Le Forum Habiter Ensemble s'inscrit directement dans le Programme de développement durable à l'horizon 2030 des Nations Unies (ODD 11 et 17).
             </p>
             <div class="odd-rail-strip" aria-hidden="true">
-              <img src="assets/images/odd/odd-17.svg" alt="" class="odd-rail-icon" width="40" height="40" loading="lazy">
               <img src="assets/images/odd/odd-11.svg" alt="" class="odd-rail-icon" width="40" height="40" loading="lazy">
-              <img src="assets/images/odd/odd-10.svg" alt="" class="odd-rail-icon" width="40" height="40" loading="lazy">
-              <img src="assets/images/odd/odd-16.svg" alt="" class="odd-rail-icon" width="40" height="40" loading="lazy">
-              <img src="assets/images/odd/odd-04.svg" alt="" class="odd-rail-icon" width="40" height="40" loading="lazy">
+              <img src="assets/images/odd/odd-17.svg" alt="" class="odd-rail-icon" width="40" height="40" loading="lazy">
             </div>
           </div>
         </aside>
 
-        <div class="chapter-body chapter-body--flush">
+        <div class="chapter-body">
           <div class="matrix-4">
             <article class="matrix-cell">
               <div>
-                <div class="cell-index" data-fr="ODD 17 // PARTENARIATS" data-en="SDG 17 // PARTNERSHIPS">ODD 17 // PARTENARIATS</div>
+                <div class="cell-index" data-fr="ODD 11 · Communautés durables" data-en="SDG 11 · Sustainable Communities">ODD 11 · Communautés durables</div>
                 <div class="odd-card-head">
                   <div class="odd-badges">
-                    <img src="assets/images/odd/odd-17.svg" alt="Icône ODD 17 — Partenariats pour la réalisation des objectifs" class="odd-icon" width="56" height="56" loading="lazy">
-                  </div>
-                  <h3 data-fr="Portage collectif et inter-organisationnel" data-en="Collective &amp; Inter-Organizational Leadership">Portage collectif et inter-organisationnel</h3>
-                </div>
-                <p data-fr="Le forum est co-porté par quatre entités (Lykkå, Nomad, Oasis, cohabitat.cc) et mobilise de multiples acteurs, répondant au critère de collaboration inter-organisationnelle recherché par la Maison du développement durable (MDD)." data-en="The forum is co-led by four entities (Lykkå, Nomad, Oasis, cohabitat.cc) and mobilizes multiple stakeholders, meeting the inter-organizational collaboration standard sought by the Maison du développement durable (MDD).">
-                  Le forum est co-porté par quatre entités (Lykkå, Nomad, Oasis, cohabitat.cc) et mobilise de multiples acteurs, répondant au critère de collaboration inter-organisationnelle recherché par la Maison du développement durable (MDD).
-                </p>
-              </div>
-              <span class="cell-tag" data-fr="ODD 17 : PARTENARIATS POUR LES OBJECTIFS" data-en="SDG 17: PARTNERSHIPS FOR THE GOALS">ODD 17 : PARTENARIATS POUR LES OBJECTIFS</span>
-            </article>
-
-            <article class="matrix-cell">
-              <div>
-                <div class="cell-index" data-fr="ODD 11 // COMMUNAUTÉS DURABLES" data-en="SDG 11 // SUSTAINABLE COMMUNITIES">ODD 11 // COMMUNAUTÉS DURABLES</div>
-                <div class="odd-card-head">
-                  <div class="odd-badges">
-                    <img src="assets/images/odd/odd-11.svg" alt="Icône ODD 11 — Villes et communautés durables" class="odd-icon" width="56" height="56" loading="lazy">
+                    <img src="assets/images/odd/odd-11.svg" alt="Icône ODD 11 — Villes et communautés durables" class="odd-icon" width="52" height="52" loading="lazy">
                   </div>
                   <h3 data-fr="Transition socioécologique et milieux de vie durables" data-en="Socio-Ecological Transition &amp; Sustainable Living">Transition socioécologique et milieux de vie durables</h3>
                 </div>
@@ -404,52 +479,35 @@
                   Il aborde directement les habitats partagés, l'éco-habitat et la résilience communautaire, s'inscrivant dans les thématiques de milieux de vie durables et de solidarité.
                 </p>
               </div>
-              <span class="cell-tag" data-fr="ODD 11 : VILLES ET COMMUNAUTÉS DURABLES" data-en="SDG 11: SUSTAINABLE CITIES &amp; COMMUNITIES">ODD 11 : VILLES ET COMMUNAUTÉS DURABLES</span>
+              <span class="cell-tag" data-fr="ODD 11 : Villes et communautés durables" data-en="SDG 11: Sustainable Cities &amp; Communities">ODD 11 : Villes et communautés durables</span>
             </article>
 
             <article class="matrix-cell">
               <div>
-                <div class="cell-index" data-fr="ODD 10 &amp; 16 // ÉQUITÉ &amp; INSTITUTIONS" data-en="SDG 10 &amp; 16 // EQUITY &amp; INSTITUTIONS">ODD 10 &amp; 16 // ÉQUITÉ &amp; INSTITUTIONS</div>
+                <div class="cell-index" data-fr="ODD 17 · Partenariats" data-en="SDG 17 · Partnerships">ODD 17 · Partenariats</div>
                 <div class="odd-card-head">
                   <div class="odd-badges">
-                    <img src="assets/images/odd/odd-10.svg" alt="Icône ODD 10 — Inégalités réduites" class="odd-icon" width="56" height="56" loading="lazy">
-                    <img src="assets/images/odd/odd-16.svg" alt="Icône ODD 16 — Paix, justice et institutions efficaces" class="odd-icon" width="56" height="56" loading="lazy">
+                    <img src="assets/images/odd/odd-17.svg" alt="Icône ODD 17 — Partenariats pour la réalisation des objectifs" class="odd-icon" width="52" height="52" loading="lazy">
                   </div>
-                  <h3 data-fr="Résolution d'enjeux de société" data-en="Addressing Systemic Societal Challenges">Résolution d'enjeux de société</h3>
+                  <h3 data-fr="Portage collectif et inter-organisationnel" data-en="Collective &amp; Inter-Organizational Leadership">Portage collectif et inter-organisationnel</h3>
                 </div>
-                <p data-fr="Le projet vise à lever des barrières normatives, juridiques et financières pour structurer une filière résidentielle reconnue et accessible hors marché." data-en="The initiative aims to remove regulatory, legal, and financial barriers to structure a recognized, accessible non-market residential sector.">
-                  Le projet vise à lever des barrières normatives, juridiques et financières pour structurer une filière résidentielle reconnue et accessible hors marché.
+                <p data-fr="Le forum est co-porté par quatre entités (Lykkå, Nomad, Oasis, cohabitat.cc) et mobilise de multiples acteurs, répondant au critère de collaboration inter-organisationnelle recherché par la Maison du développement durable (MDD)." data-en="The forum is co-led by four entities (Lykkå, Nomad, Oasis, cohabitat.cc) and mobilizes multiple stakeholders, meeting the inter-organizational collaboration standard sought by the Maison du développement durable (MDD).">
+                  Le forum est co-porté par quatre entités (Lykkå, Nomad, Oasis, cohabitat.cc) et mobilise de multiples acteurs, répondant au critère de collaboration inter-organisationnelle recherché par la Maison du développement durable (MDD).
                 </p>
               </div>
-              <span class="cell-tag" data-fr="ODD 10 : INÉGALITÉS RÉDUITES • ODD 16 : INSTITUTIONS" data-en="SDG 10: REDUCED INEQUALITIES • SDG 16: INSTITUTIONS">ODD 10 : INÉGALITÉS RÉDUITES • ODD 16 : INSTITUTIONS</span>
-            </article>
-
-            <article class="matrix-cell">
-              <div>
-                <div class="cell-index" data-fr="ODD 4 // SAVOIRS OUVERTS" data-en="SDG 4 // OPEN KNOWLEDGE">ODD 4 // SAVOIRS OUVERTS</div>
-                <div class="odd-card-head">
-                  <div class="odd-badges">
-                    <img src="assets/images/odd/odd-04.svg" alt="Icône ODD 4 — Éducation de qualité" class="odd-icon" width="56" height="56" loading="lazy">
-                  </div>
-                  <h3 data-fr="Diffusion hybride et ouverture" data-en="Hybrid Reach &amp; Open Knowledge">Diffusion hybride et ouverture</h3>
-                </div>
-                <p data-fr="Conçu en format bilingue et hybride (présentiel et virtuel), il favorise le partage ouvert des connaissances et rejoint un large public de professionnel·les et de citoyen·nes." data-en="Designed in a bilingual and hybrid format (in-person and virtual), it fosters open knowledge sharing and reaches a broad audience of professionals and citizens.">
-                  Conçu en format bilingue et hybride (présentiel et virtuel), il favorise le partage ouvert des connaissances et rejoint un large public de professionnel·les et de citoyen·nes.
-                </p>
-              </div>
-              <span class="cell-tag" data-fr="ODD 4 : ÉDUCATION DE QUALITÉ &amp; PARTAGE OUVERT" data-en="SDG 4: QUALITY EDUCATION &amp; OPEN SHARING">ODD 4 : ÉDUCATION DE QUALITÉ &amp; PARTAGE OUVERT</span>
+              <span class="cell-tag" data-fr="ODD 17 : Partenariats pour les objectifs" data-en="SDG 17: Partnerships for the Goals">ODD 17 : Partenariats pour les objectifs</span>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. MANIFESTATION D'INTÉRÊT — Bouton principal vers le Google Form -->
-    <section id="interet" class="chapter" aria-labelledby="cta-heading">
+    <!-- 8. MANIFESTATION D'INTÉRÊT — Bouton principal vers le Google Form -->
+    <section id="interet" class="chapter chapter--warm" aria-labelledby="cta-heading">
       <div class="chapter-grid">
         <aside class="chapter-rail">
           <div class="chapter-rail-sticky">
-            <span class="chapter-num">06 / PARTICIPEZ</span>
+            <span class="chapter-num" data-fr="Participez" data-en="Get Involved">Participez</span>
             <h2 id="cta-heading" class="chapter-title" data-fr="Manifestation d'intérêt" data-en="Express Your Interest">Manifestation d'intérêt</h2>
             <p class="chapter-lead" data-fr="Nous aimerions connaître votre intérêt, vos attentes et la manière dont vous aimeriez participer." data-en="We would love to learn about your interest, expectations, and how you would like to participate.">
               Nous aimerions connaître votre intérêt, vos attentes et la manière dont vous aimeriez participer.
@@ -457,7 +515,7 @@
           </div>
         </aside>
 
-        <div class="chapter-body chapter-body--flush">
+        <div class="chapter-body">
           <div class="cta-panel">
             <h3 data-fr="Remplissez notre court formulaire (3 minutes)" data-en="Fill out our short interest form (3 minutes)">Remplissez notre court formulaire (3 minutes)</h3>
             <p data-fr="Que vous soyez professionnel·le, acteur institutionnel, porteur·euse de projet ou personne intéressée par l'habitat partagé, vos réponses nous aideront à orienter les thématiques et le format du Forum. N'hésitez pas à transmettre cette invitation à toute personne ou organisation susceptible de contribuer à cette réflexion." data-en="Whether you are a professional, institutional actor, project builder, or someone interested in shared housing, your input will help shape the Forum's themes and format. Feel free to share this invitation with anyone or any organization that could contribute.">
@@ -473,12 +531,12 @@
       </div>
     </section>
 
-    <!-- 8. ORGANISATIONS INITIATRICES & PORTEUR·EUSES -->
+    <!-- 9. ORGANISATIONS INITIATRICES & PORTEUR·EUSES -->
     <section id="initiative" class="chapter" aria-labelledby="ch06-title">
       <div class="chapter-grid">
         <aside class="chapter-rail">
           <div class="chapter-rail-sticky">
-            <span class="chapter-num">07 / INITIATIVE</span>
+            <span class="chapter-num" data-fr="Initiative" data-en="Initiative">Initiative</span>
             <h2 id="ch06-title" class="chapter-title" data-fr="Les quatre organisations initiatrices" data-en="The Four Initiating Organizations">Les quatre organisations initiatrices</h2>
             <p class="chapter-lead" data-fr="Une démarche indépendante co-portée à parts égales par quatre organisations complémentaires de l'habitat partagé au Québec." data-en="An independent initiative jointly spearheaded on equal footing by four complementary shared housing organizations in Quebec.">
               Une démarche indépendante co-portée à parts égales par quatre organisations complémentaires de l'habitat partagé au Québec.
@@ -486,15 +544,15 @@
           </div>
         </aside>
 
-        <div class="chapter-body chapter-body--flush">
+        <div class="chapter-body">
           <div class="orgs-grid">
             <!-- 1. Lykkå Cohabitation + Trine Veiss Mikkelsen -->
             <div class="org-person-pair">
               <article class="org-tile">
                 <div>
-                  <span class="org-role" data-fr="CO-INITIATEUR // FACILITATION &amp; COMMUNAUTÉS" data-en="CO-INITIATOR // FACILITATION &amp; COHOUSING">CO-INITIATEUR // FACILITATION &amp; COMMUNAUTÉS</span>
+                  <span class="org-role" data-fr="Co-initiateur · Facilitation &amp; communautés" data-en="Co-initiator · Facilitation &amp; cohousing">Co-initiateur · Facilitation &amp; communautés</span>
                   <div class="org-brand-row">
-                    <img src="assets/images/icon-lykka.svg" alt="" class="org-icon" width="38" height="38" loading="lazy">
+                    <img src="assets/images/icon-lykka.svg" alt="" class="org-icon" width="40" height="40" loading="lazy">
                     <h3>Lykkå Cohabitation</h3>
                   </div>
                   <p data-fr="Organisation dédiée au développement communautaire, à la gouvernance participative et à l'accompagnement d'espaces de vie partagés centrés sur le bien-être collectif." data-en="Organization dedicated to community development, participatory governance, and guiding shared living spaces centered on collective well-being.">
@@ -525,9 +583,9 @@
             <div class="org-person-pair">
               <article class="org-tile">
                 <div>
-                  <span class="org-role" data-fr="CO-INITIATEUR // COLIVING &amp; EXPÉRIENCE" data-en="CO-INITIATOR // COLIVING &amp; EXPERIENCE">CO-INITIATEUR // COLIVING &amp; EXPÉRIENCE</span>
+                  <span class="org-role" data-fr="Co-initiateur · Coliving &amp; expérience" data-en="Co-initiator · Coliving &amp; experience">Co-initiateur · Coliving &amp; expérience</span>
                   <div class="org-brand-row">
-                    <img src="assets/images/icon-nomad.png" alt="" class="org-icon" width="38" height="38" loading="lazy">
+                    <img src="assets/images/icon-nomad.png" alt="" class="org-icon" width="40" height="40" loading="lazy">
                     <h3>Nomad Coliving</h3>
                   </div>
                   <p data-fr="Premier espace de coliving pour nomades numériques et télétravailleurs au Canada, pionnier de l'hospitalité communautaire et de la colocation structurée à Montréal." data-en="Canada's first coliving space for digital nomads and remote professionals, pioneering community hospitality and structured shared housing in Montreal.">
@@ -558,9 +616,9 @@
             <div class="org-person-pair">
               <article class="org-tile">
                 <div>
-                  <span class="org-role" data-fr="CO-INITIATEUR // COLIVING ÉCOLOGIQUE &amp; SOLIDAIRE" data-en="CO-INITIATOR // ECOLOGICAL &amp; SOLIDARITY COLIVING">CO-INITIATEUR // COLIVING ÉCOLOGIQUE &amp; SOLIDAIRE</span>
+                  <span class="org-role" data-fr="Co-initiateur · Coliving écologique &amp; solidaire" data-en="Co-initiator · Ecological &amp; solidarity coliving">Co-initiateur · Coliving écologique &amp; solidaire</span>
                   <div class="org-brand-row">
-                    <img src="assets/images/icon-oasis.svg" alt="" class="org-icon" width="38" height="38" loading="lazy">
+                    <img src="assets/images/icon-oasis.svg" alt="" class="org-icon" width="40" height="40" loading="lazy">
                     <h3>Oasis Coliving</h3>
                   </div>
                   <p data-fr="Initiative montréalaise de coliving urbain, écologique et solidaire portée par Thomas Marin pour expérimenter la vie communautaire et l'inclusion en milieu urbain." data-en="Montreal-based urban, ecological, and solidarity coliving initiative spearheaded by Thomas Marin to pioneer inclusive community living in the city.">
@@ -591,9 +649,9 @@
             <div class="org-person-pair">
               <article class="org-tile">
                 <div>
-                  <span class="org-role" data-fr="CO-INITIATEUR // SYSTÈMES CIVIQUES &amp; COMMUNS" data-en="CO-INITIATOR // CIVIC SYSTEMS &amp; COMMONS">CO-INITIATEUR // SYSTÈMES CIVIQUES &amp; COMMUNS</span>
+                  <span class="org-role" data-fr="Co-initiateur · Systèmes civiques &amp; communs" data-en="Co-initiator · Civic systems &amp; commons">Co-initiateur · Systèmes civiques &amp; communs</span>
                   <div class="org-brand-row">
-                    <img src="assets/images/icon-cohabitat.png" alt="" class="org-icon" width="38" height="38" loading="lazy">
+                    <img src="assets/images/icon-cohabitat.png" alt="" class="org-icon" width="40" height="40" loading="lazy">
                     <h3>cohabitat.cc</h3>
                   </div>
                   <p data-fr="OBNL (requête de lettres patentes en cours au REQ) concevant des modèles financiers ouverts et des infrastructures mutualisées hors marché axées sur la mobilité active." data-en="Non-profit (incorporation pending with REQ) developing open financial models and non-market shared housing infrastructure built around active mobility.">
@@ -626,20 +684,20 @@
 
   </main>
 
-  <!-- Pied de page / Colophon -->
+  <!-- Pied de page -->
   <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-col">
         <p class="footer-brand">Forum Habiter Ensemble</p>
-        <p style="margin: 0 0 1rem; font-size: 0.9rem; color: rgba(243, 239, 230, 0.85);" data-fr="Coliving, habitat partagé et communautés intentionnelles. Événement indépendant en préparation — Printemps 2027, Montréal." data-en="Coliving, shared housing, and intentional communities. Independent gathering in preparation — Spring 2027, Montreal.">
+        <p style="margin: 0 0 1rem; font-size: 0.94rem; color: rgba(250, 247, 242, 0.85); max-inline-size: 40ch;" data-fr="Coliving, habitat partagé et communautés intentionnelles. Événement indépendant en préparation — Printemps 2027, Montréal." data-en="Coliving, shared housing, and intentional communities. Independent gathering in preparation — Spring 2027, Montreal.">
           Coliving, habitat partagé et communautés intentionnelles. Événement indépendant en préparation — Printemps 2027, Montréal.
         </p>
         <div class="footer-motif-box">
-          <svg class="stair-icon stair-icon--inverse" width="46" height="38" aria-hidden="true">
+          <svg class="stair-icon stair-icon--inverse" width="42" height="34" aria-hidden="true">
             <use href="assets/icons.svg#icon-stair"></use>
           </svg>
-          <p style="margin: 0; font-family: var(--font-mono); font-size: 0.74rem; color: var(--depanneur-yellow);">
-            DOMAINE // FORUM.COHABITAT.CC<br>IMPRIMÉ CIVIQUE MONTRÉALAIS
+          <p style="margin: 0; font-size: 0.82rem; color: rgba(250, 247, 242, 0.85);">
+            forum.cohabitat.cc<br>Montréal · Printemps 2027
           </p>
         </div>
       </div>
@@ -647,17 +705,17 @@
       <div class="footer-col">
         <h4 data-fr="Sommaire" data-en="Contents">Sommaire</h4>
         <ul class="footer-links">
-          <li><a href="#pourquoi" data-fr="01. Pourquoi ce forum ?" data-en="01. Why This Forum?">01. Pourquoi ce forum ?</a></li>
-          <li><a href="#ambition" data-fr="02. Notre ambition" data-en="02. Our Ambition">02. Notre ambition</a></li>
-          <li><a href="#definition" data-fr="03. Qu'est-ce que l'habitat partagé ?" data-en="03. What Is Shared Housing?">03. Qu'est-ce que l'habitat partagé ?</a></li>
-          <li><a href="#pistes" data-fr="04. Pistes de réflexion" data-en="04. Themes">04. Pistes de réflexion</a></li>
-          <li><a href="#odd" data-fr="05. Développement durable (ODD)" data-en="05. Sustainable Development (SDGs)">05. Développement durable (ODD)</a></li>
-          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScC3bzdExyLqFl7yCNSpQvRmz5WL_TJ1ysKrieBtQ_Z8rOYjg/viewform" target="_blank" rel="noopener noreferrer" data-fr="Formulaire d'intérêt (Google Form) ↗" data-en="Interest Form (Google Form) ↗">Formulaire d'intérêt (Google Form) ↗</a></li>
+          <li><a href="#constats" data-fr="Pourquoi maintenant ? (Les chiffres)" data-en="Why Now? (The Data)">Pourquoi maintenant ? (Les chiffres)</a></li>
+          <li><a href="#pourquoi" data-fr="Pourquoi ce forum ?" data-en="Why This Forum?">Pourquoi ce forum ?</a></li>
+          <li><a href="#definition" data-fr="Qu'est-ce que l'habitat partagé ?" data-en="What Is Shared Housing?">Qu'est-ce que l'habitat partagé ?</a></li>
+          <li><a href="#pistes" data-fr="Pistes de réflexion" data-en="Themes">Pistes de réflexion</a></li>
+          <li><a href="#odd" data-fr="Développement durable (ODD)" data-en="Sustainable Development (SDGs)">Développement durable (ODD)</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScC3bzdExyLqFl7yCNSpQvRmz5WL_TJ1ysKrieBtQ_Z8rOYjg/viewform" target="_blank" rel="noopener noreferrer" data-fr="Formulaire d'intérêt ↗" data-en="Interest Form ↗">Formulaire d'intérêt ↗</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4 data-fr="Partenaires Initiateurs" data-en="Initiating Partners">Partenaires Initiateurs</h4>
+        <h4 data-fr="Partenaires initiateurs" data-en="Initiating Partners">Partenaires initiateurs</h4>
         <ul class="footer-links">
           <li><a href="https://www.lykka.org/" target="_blank" rel="noopener noreferrer">Lykkå Cohabitation ↗</a></li>
           <li><a href="https://www.nomadcoliving.com/" target="_blank" rel="noopener noreferrer">Nomad Coliving ↗</a></li>
@@ -669,8 +727,8 @@
     </div>
 
     <div class="footer-colophon">
-      <span data-fr="DOCUMENT DE MOBILISATION OUVERTE — LICENCE CREATIVE COMMONS BY-SA 4.0" data-en="OPEN MOBILIZATION DOCUMENT — CREATIVE COMMONS BY-SA 4.0">DOCUMENT DE MOBILISATION OUVERTE — LICENCE CREATIVE COMMONS BY-SA 4.0</span>
-      <span>MONTRÉAL // PRINTEMPS 2027</span>
+      <span data-fr="Document de mobilisation ouverte — Licence Creative Commons BY-SA 4.0" data-en="Open mobilization document — Creative Commons BY-SA 4.0">Document de mobilisation ouverte — Licence Creative Commons BY-SA 4.0</span>
+      <span>Montréal · Printemps 2027</span>
     </div>
   </footer>
 

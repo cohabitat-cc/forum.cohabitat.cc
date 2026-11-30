@@ -1,7 +1,7 @@
 /* ==========================================================================
-   FORUM HABITER ENSEMBLE — Édition Montréal, Avril 2027
-   Direction artistique : « Tactile Print Zine & Neighborhood Bulletin »
-   Imprimé communautaire, risographie montréalaise & bulletin de quartier
+   FORUM HABITER ENSEMBLE — Édition Montréal, Printemps 2027
+   Direction artistique : Chaleureux, doux, humain et lisible
+   (Warm, soft, simple & connectable — habitat partagé au Québec)
    ========================================================================== */
 
 *,
@@ -11,34 +11,53 @@
 }
 
 :root {
-  /* Paper & Ink Palette — Tactile Print Zine (Montréal) */
-  --paper: #F3EFE6;            /* Unbleached newsprint / wheatpaste poster paper */
-  --paper-secondary: #E8E2D5;  /* Aged Montreal limestone grey-beige */
-  --paper-sheet: #F8F5EE;      /* Crisp zine inner sheet (never sterile #FFF) */
-  --ink: #181816;              /* Heavy risograph charcoal-black (wrought-iron) */
-  --ink-muted: #4A4843;        /* Overprinted secondary charcoal ink */
+  color-scheme: light;
 
-  /* Risograph & Urban Accents */
-  --terracotta: #C24B32;       /* St-Laurent red-brick / terracotta orange */
-  --terracotta-dark: #9E3822;  /* Deep overprinted brick ink */
-  --terracotta-tint: #F5E1DC;  /* Light terracotta riso wash */
-  --ruelle-green: #2B5B44;     /* Ruelle verte forest green */
-  --ruelle-tint: #DCE8E1;      /* Soft ruelle verte riso wash */
-  --depanneur-yellow: #E2A83E; /* Hand-painted dépanneur sign yellow */
-  --depanneur-tint: #F7EBD2;   /* Warm yellow notice paper */
+  /* Soft Pastel & Scandinavian Warm Palette (anchored on #45524D) */
+  --paper: #FDFBF7;            /* Soft warm ivory / porcelain */
+  --paper-secondary: #F4F0E8;  /* Gentle pastel oat / sand */
+  --paper-sheet: #FFFFFF;      /* Soft pure white card surface */
+  --ink: #2E3834;              /* Calm deep pine-slate (never harsh black) */
+  --ink-muted: #45524D;        /* Soft sage-slate (from Trine's mockup, 7.8:1+) */
 
-  /* Structural Rules & Tear-Off Borders (0px to 3px radius strictly) */
-  --rule-strong: 2px solid #181816;
-  --rule-thin: 1px solid #181816;
-  --rule-dashed: 1.5px dashed #181816;
-  --radius-zine: 2px;
+  /* Soft Pastel Botanical & Clay Accents */
+  --terracotta: #B35B46;       /* Soft dusty rose-terracotta (4.6:1 with white) */
+  --terracotta-dark: #984936;  /* Deeper dusty clay for hover */
+  --terracotta-tint: #F9ECE8;  /* Pastel blush peach wash */
+  --ruelle-green: #4F7263;     /* Soft muted eucalyptus-sage (5.2:1 with white) */
+  --ruelle-tint: #EBF3EE;      /* Misty pastel sage wash */
+  --depanneur-yellow: #F3D98B; /* Soft pastel buttercream */
+  --depanneur-tint: #FDF6DF;   /* Gentle pastel vanilla-butter wash */
 
-  /* Typography — Fraunces + Public Sans + IBM Plex Mono */
-  --font-display: 'Fraunces', Georgia, serif;
-  --font-sans: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  /* Ultra-Soft Hairlines, Radii & Airy Shadows */
+  --border-soft: rgba(69, 82, 77, 0.11);
+  --border-medium: rgba(69, 82, 77, 0.22);
+  --rule-strong: 1px solid rgba(69, 82, 77, 0.12);
+  --rule-thin: 1px solid rgba(69, 82, 77, 0.08);
+  --rule-dashed: 1.5px dashed rgba(69, 82, 77, 0.20);
+  --radius-zine: 14px;
+  --radius-card: 22px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 2px 12px rgba(46, 56, 52, 0.04);
+  --shadow-md: 0 12px 32px rgba(46, 56, 52, 0.07);
+
+  /* Typography — Lora (soft organic serif) + Plus Jakarta Sans (friendly soft sans) */
+  --font-display: 'Lora', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --container-max: 1320px;
+  --container-max: 1160px;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --ink: #171412;
+    --ink-muted: #3A342F;
+    --border-soft: rgba(23, 20, 18, 0.35);
+    --border-medium: rgba(23, 20, 18, 0.55);
+    --rule-strong: 1.5px solid #171412;
+    --rule-thin: 1px solid rgba(23, 20, 18, 0.45);
+  }
 }
 
 html {
@@ -61,20 +80,11 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: 1rem;
-  line-height: 1.62;
+  line-height: 1.65;
+  text-align: start;
+  overflow-wrap: break-word;
   position: relative;
   -webkit-font-smoothing: antialiased;
-}
-
-/* Subtle SVG Paper Grain / Risograph Fiber Overlay (No CSS Gradients) */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 999;
-  pointer-events: none;
-  opacity: 0.26;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.09 0 0 0 0 0.09 0 0 0 0 0.08 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 img,
@@ -85,10 +95,10 @@ svg {
 }
 
 a {
-  color: var(--ink);
+  color: var(--ruelle-green);
   text-decoration-thickness: 1.5px;
   text-underline-offset: 0.22em;
-  transition: color 0.15s ease, background-color 0.15s ease;
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
 }
 
 a:hover {
@@ -119,13 +129,13 @@ a:hover {
   z-index: 300;
   padding: 0.75rem 1.25rem;
   background: var(--ink);
-  color: var(--paper);
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
+  color: var(--paper-sheet);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
   font-weight: 600;
   text-decoration: none;
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
 }
 
 .skip-link:focus {
@@ -134,104 +144,91 @@ a:hover {
 
 .shell {
   inline-size: 100%;
-  max-inline-size: var(--container-max);
-  margin-inline: auto;
-  border-inline: var(--rule-strong);
   background-color: var(--paper);
 }
 
 /* ==========================================================================
-   Rubber Stamps & Rotated Zine Badges (-1deg)
+   Soft Pills & Badges
    ========================================================================== */
 
 .zine-stamp {
   display: inline-block;
-  padding: 0.18rem 0.55rem;
-  background-color: var(--depanneur-yellow);
+  padding: 0.25rem 0.75rem;
+  background-color: var(--depanneur-tint);
   color: var(--ink);
-  border: 1.5px solid var(--ink);
-  border-radius: var(--radius-zine);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  transform: rotate(-1deg);
-  box-shadow: 2px 2px 0 var(--ink);
+  border: 1px solid rgba(230, 182, 92, 0.55);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .zine-stamp--terracotta {
-  background-color: var(--terracotta);
-  color: var(--paper);
-  transform: rotate(-1deg);
+  background-color: var(--terracotta-tint);
+  color: var(--terracotta-dark);
+  border-color: rgba(184, 74, 50, 0.25);
 }
 
 .zine-stamp--ruelle {
-  background-color: var(--ruelle-green);
-  color: var(--paper);
-  transform: rotate(-1deg);
+  background-color: var(--ruelle-tint);
+  color: var(--ruelle-green);
+  border-color: rgba(47, 93, 75, 0.25);
 }
 
 /* ==========================================================================
-   Top Technical Bar & Masthead Navigation
+   Soft Top Announcement Strip & Warm Sticky Header
    ========================================================================== */
 
 .tech-bar {
   border-block-end: var(--rule-thin);
-  background-color: var(--paper-secondary);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: var(--ink);
+  background-color: var(--ruelle-tint);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
 }
 
 .tech-bar-inner {
   max-inline-size: var(--container-max);
   margin-inline: auto;
-  padding: 0.5rem 1.25rem;
+  padding: 0.55rem 1.5rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  border-inline: var(--rule-strong);
+  justify-content: center;
+  gap: 0.4rem 1.25rem;
+  text-align: center;
 }
 
 .tech-bar strong {
   color: var(--ink);
-  font-weight: 700;
-  background-color: var(--depanneur-yellow);
-  padding: 0.08rem 0.38rem;
-  border: 1px solid var(--ink);
-  display: inline-block;
-  transform: rotate(-1deg);
+  font-weight: 600;
 }
 
 .site-header {
   position: sticky;
   inset-block-start: 0;
   z-index: 100;
-  background-color: var(--paper-secondary);
-  border-block-end: var(--rule-strong);
+  background-color: rgba(253, 251, 247, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-block-end: var(--rule-thin);
 }
 
 .header-inner {
   max-inline-size: var(--container-max);
   margin-inline: auto;
-  padding-inline: 1.25rem;
-  min-block-size: 74px;
+  padding-inline: 1.5rem;
+  min-block-size: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  border-inline: var(--rule-strong);
 }
 
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.85rem;
+  gap: 0.8rem;
   text-decoration: none;
   color: var(--ink);
   flex-shrink: 0;
@@ -240,14 +237,14 @@ a:hover {
 .brand-mark {
   inline-size: 40px;
   block-size: 40px;
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background-color: var(--paper);
-  box-shadow: 2px 2px 0 var(--ink);
+  background-color: var(--paper-sheet);
+  box-shadow: var(--shadow-sm);
   flex-shrink: 0;
 }
 
@@ -265,57 +262,39 @@ a:hover {
 
 .stair-icon--inverse {
   --icon-ink: var(--paper);
-  --icon-accent: var(--terracotta);
-  --icon-highlight: var(--depanneur-yellow);
+  --icon-accent: var(--depanneur-yellow);
+  --icon-highlight: var(--paper);
 }
 
 .brand-text {
   display: flex;
   flex-direction: column;
-  line-height: 1.08;
+  line-height: 1.15;
 }
 
 .brand-title {
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.18rem;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: -0.015em;
   color: var(--ink);
 }
 
 .brand-sub {
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
   color: var(--ink-muted);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   margin-block-start: 2px;
 }
 
-/* Montreal Triplex Wrought-Iron Spiral Staircase Motif in Header */
 .mtl-stair-motif {
   display: none;
-  align-items: center;
-  gap: 0.45rem;
-  padding-inline: 0.65rem;
-  border-inline: var(--rule-dashed);
-  color: var(--ink);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-@media (min-width: 1180px) {
-  .mtl-stair-motif {
-    display: inline-flex;
-  }
 }
 
 .header-controls {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.85rem;
 }
 
 .nav-menu {
@@ -327,7 +306,7 @@ a:hover {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.1rem;
+  gap: 1.25rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -337,52 +316,45 @@ a:hover {
   display: inline-flex;
   align-items: center;
   min-block-size: 44px;
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
   text-decoration: none;
-  color: var(--ink);
+  color: var(--ink-muted);
 }
 
 .nav-links a:hover {
   color: var(--terracotta);
-  text-decoration: underline;
 }
 
-/* Physical Ink Stamp Switch for FR / EN */
+/* Soft Pill Switch for FR / EN */
 .lang-switch {
   display: inline-flex;
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
-  background-color: var(--paper);
-  padding: 2px;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-pill);
+  background-color: var(--paper-sheet);
+  padding: 3px;
   gap: 2px;
-  box-shadow: 2px 2px 0 var(--ink);
-  transform: rotate(-1deg);
 }
 
 .lang-btn {
-  border: 1px solid transparent;
-  border-radius: 1px;
+  border: 0;
+  border-radius: var(--radius-pill);
   background-color: transparent;
-  color: var(--ink);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 700;
+  color: var(--ink-muted);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
   min-inline-size: 38px;
-  min-block-size: 34px;
-  padding: 0 0.5rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  min-block-size: 32px;
+  padding: 0 0.6rem;
   cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
 }
 
 .lang-btn[aria-pressed="true"] {
-  background-color: var(--terracotta);
-  color: var(--paper);
-  border-color: var(--ink);
+  background-color: var(--ruelle-green);
+  color: #FFFFFF;
 }
 
 .nav-toggle {
@@ -391,29 +363,28 @@ a:hover {
   justify-content: center;
   min-inline-size: 44px;
   min-block-size: 44px;
-  padding: 0.5rem 0.75rem;
-  background-color: var(--paper);
+  padding: 0.5rem 0.95rem;
+  background-color: var(--paper-sheet);
   color: var(--ink);
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
-  box-shadow: 2px 2px 0 var(--ink);
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 700;
-  text-transform: uppercase;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 600;
   cursor: pointer;
 }
 
 @media (max-width: 980px) {
   .nav-menu {
     position: fixed;
-    inset-block-start: 74px;
+    inset-block-start: 76px;
     inset-inline: 0;
-    background-color: var(--paper-secondary);
+    background-color: var(--paper);
     border-block-end: var(--rule-strong);
+    box-shadow: var(--shadow-md);
     flex-direction: column;
     align-items: stretch;
-    padding: 1.25rem;
+    padding: 1.25rem 1.5rem 1.75rem;
     gap: 0.75rem;
   }
 
@@ -443,167 +414,267 @@ a:hover {
 }
 
 /* ==========================================================================
-   Buttons (Tactile Print Stamp Style — 0px to 3px radius, Zero Pill)
+   Buttons (Soft Rounded Pills — Warm & Inviting)
    ========================================================================== */
 
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.6rem;
+  gap: 0.55rem;
   min-block-size: 48px;
-  padding: 0.75rem 1.3rem;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  padding: 0.75rem 1.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
-  background-color: var(--paper);
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-pill);
+  background-color: var(--paper-sheet);
   color: var(--ink);
-  transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .btn-sm {
   min-block-size: 40px;
-  padding: 0.45rem 0.85rem;
-  font-size: 0.74rem;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.86rem;
+}
+
+.btn-lg {
+  min-block-size: 54px;
+  padding: 0.9rem 1.85rem;
+  font-size: 1rem;
 }
 
 .btn-primary {
   background-color: var(--terracotta);
-  color: var(--paper);
-  border-color: var(--ink);
-  box-shadow: 3px 3px 0 var(--ink);
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(184, 74, 50, 0.24);
 }
 
 .btn-primary:hover {
   background-color: var(--terracotta-dark);
-  color: var(--paper);
+  color: #FFFFFF;
+  box-shadow: 0 6px 20px rgba(184, 74, 50, 0.30);
 }
 
 .btn-outline {
-  background-color: var(--paper);
+  background-color: var(--paper-sheet);
   color: var(--ink);
-  box-shadow: 3px 3px 0 var(--ink);
+  border-color: var(--border-medium);
 }
 
 .btn-outline:hover {
-  background-color: var(--ruelle-green);
-  color: var(--paper);
+  background-color: var(--ruelle-tint);
+  border-color: var(--ruelle-green);
+  color: var(--ruelle-green);
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .btn-primary:hover,
   .btn-outline:hover {
-    transform: translate(-1px, -1px);
-    box-shadow: 4px 4px 0 var(--ink);
+    transform: translateY(-1px);
   }
 
   .btn-primary:active,
   .btn-outline:active {
-    transform: translate(2px, 2px);
-    box-shadow: 1px 1px 0 var(--ink);
+    transform: translateY(0);
   }
 }
 
 /* ==========================================================================
-   Hero Poster / Risograph Print Block (FIG. 01)
+   Hero Section — Warm, Human & Connectable
    ========================================================================== */
 
 .hero {
-  border-block-end: var(--rule-strong);
+  background-color: var(--paper);
+  padding-block: clamp(2.75rem, 6vw, 4.75rem);
+  border-block-end: var(--rule-thin);
 }
 
 .hero-top-grid {
+  max-inline-size: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
   display: grid;
   grid-template-columns: 1fr;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: center;
 }
 
-@media (min-width: 980px) {
+@media (min-width: 960px) {
   .hero-top-grid {
-    grid-template-columns: 1.12fr 0.88fr;
+    grid-template-columns: 1.1fr 0.9fr;
   }
 }
 
 .hero-editorial {
-  padding: clamp(2rem, 4.5vw, 3.5rem) clamp(1.25rem, 3.5vw, 2.75rem);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  border-block-end: var(--rule-strong);
-  background-color: var(--paper);
-}
-
-@media (min-width: 980px) {
-  .hero-editorial {
-    border-block-end: 0;
-    border-inline-end: var(--rule-strong);
-  }
+  gap: 1.25rem;
+  background-color: transparent;
+  padding: 0;
+  border: 0;
 }
 
 .hero-kicker {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   align-self: flex-start;
-  padding: 0.25rem 0.65rem;
-  background-color: var(--depanneur-yellow);
-  border: 1.5px solid var(--ink);
-  border-radius: var(--radius-zine);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--ink);
-  font-weight: 700;
-  margin-block-end: 1.35rem;
-  transform: rotate(-1deg);
-  box-shadow: 2px 2px 0 var(--ink);
+  padding: 0.35rem 0.9rem;
+  background-color: var(--ruelle-tint);
+  border: 1px solid rgba(47, 93, 75, 0.22);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ruelle-green);
+  margin: 0;
 }
 
 h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.35rem, 1.4rem + 3.4vw, 4.4rem);
-  font-weight: 800;
-  line-height: 0.98;
-  letter-spacing: -0.025em;
-  margin: 0 0 1.1rem;
+  font-size: clamp(2.35rem, 1.5rem + 2.6vw, 3.65rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  margin: 0;
   color: var(--ink);
 }
 
 h1 em {
   font-family: var(--font-display);
   font-style: italic;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--terracotta);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.12em;
+  text-decoration: none;
 }
 
 .hero-subtitle {
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(1.2rem, 0.95rem + 1.1vw, 1.65rem);
-  line-height: 1.3;
-  margin: 0 0 1.25rem;
+  font-weight: 500;
+  font-size: clamp(1.18rem, 1rem + 0.85vw, 1.5rem);
+  line-height: 1.4;
+  text-wrap: balance;
+  margin: 0;
   color: var(--ruelle-green);
 }
 
 .hero-description {
-  font-size: 1.02rem;
-  color: var(--ink);
-  max-inline-size: none;
+  font-size: 1.04rem;
+  color: var(--ink-muted);
+  max-inline-size: 62ch;
   text-wrap: pretty;
-  margin: 0 0 2rem;
+  margin: 0;
 }
 
-.hero-actions {
+.hero-cta-box {
+  margin-block-start: 0.75rem;
+  padding: 1.25rem 1.4rem;
+  background: linear-gradient(135deg, var(--terracotta-tint) 0%, var(--depanneur-tint) 100%);
+  border: 1px solid rgba(179, 91, 70, 0.22);
+  border-radius: var(--radius-card);
   display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-cta-note {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+/* Editorial Highlight Card ("Un choix de vie, pas un plan B") */
+.choice-callout {
+  margin-block-start: 2rem;
+  padding: clamp(1.75rem, 3.5vw, 2.5rem);
+  background: linear-gradient(145deg, var(--paper-sheet) 0%, var(--ruelle-tint) 100%);
+  border: 1px solid rgba(79, 114, 99, 0.22);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.choice-callout__eyebrow {
+  display: inline-block;
+  padding: 0.22rem 0.75rem;
+  background-color: var(--paper-sheet);
+  color: var(--ruelle-green);
+  border: 1px solid rgba(79, 114, 99, 0.22);
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-block-end: 0.85rem;
+}
+
+.choice-callout h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.38rem, 1.1rem + 1vw, 1.85rem);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 0 0 0.85rem;
+  text-wrap: balance;
+}
+
+.choice-callout p {
+  margin: 0;
+  font-size: 1.04rem;
+  line-height: 1.7;
+  color: var(--ink-muted);
+  max-inline-size: 68ch;
+  text-wrap: pretty;
+}
+
+/* Community Photo Cards — Warm, Softly Framed */
+.photo-card {
+  margin: 0;
+  background-color: var(--paper-sheet);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+}
+
+.photo-card__img {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-card--wide .photo-card__img {
+  aspect-ratio: 16 / 10;
+}
+
+.photo-card figcaption {
+  padding: 0.9rem 1.2rem;
+  background-color: var(--paper-sheet);
+  border-block-start: var(--rule-thin);
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+
+.photo-strip {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-block-start: 2rem;
+}
+
+@media (min-width: 720px) {
+  .photo-strip {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 /* Right Column: Hand-Inked Architectural Stamp / Risograph Print on Warm Paper */
@@ -797,76 +868,92 @@ h1 em {
 }
 
 /* ==========================================================================
-   Zine Split Layout (Index Rail + Content Column)
+   Soft Editorial Sections (Alternating Warm Linen & Sand Bands)
    ========================================================================== */
 
 .chapter {
-  border-block-end: var(--rule-strong);
+  padding-block: clamp(3rem, 6vw, 4.75rem);
+  border-block-end: var(--rule-thin);
+  background-color: var(--paper);
+}
+
+.chapter--warm {
+  background-color: var(--paper-secondary);
 }
 
 .chapter-grid {
+  max-inline-size: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
   display: grid;
   grid-template-columns: 1fr;
+  gap: clamp(1.75rem, 3.5vw, 3rem);
 }
 
 @media (min-width: 960px) {
   .chapter-grid {
-    grid-template-columns: 300px 1fr;
+    grid-template-columns: 310px 1fr;
+    align-items: start;
   }
+}
+
+.chapter-grid--stack {
+  grid-template-columns: 1fr;
 }
 
 .chapter-rail {
-  padding: clamp(1.75rem, 3.5vw, 2.75rem) 1.5rem;
-  border-block-end: var(--rule-thin);
-  background-color: var(--paper-secondary);
+  padding: 0;
+  border: 0;
+  background-color: transparent;
 }
 
 @media (min-width: 960px) {
-  .chapter-rail {
-    border-block-end: 0;
-    border-inline-end: var(--rule-strong);
-  }
-
   .chapter-rail-sticky {
     position: sticky;
-    inset-block-start: 96px;
+    inset-block-start: 100px;
   }
+}
+
+.chapter-header-wide {
+  max-inline-size: 68ch;
+  margin-block-end: 2rem;
 }
 
 .chapter-num {
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  background-color: var(--terracotta);
-  color: var(--paper);
-  padding: 0.15rem 0.5rem;
-  border: 1px solid var(--ink);
-  border-radius: var(--radius-zine);
-  margin-block-end: 0.75rem;
-  transform: rotate(-1deg);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background-color: var(--terracotta-tint);
+  color: var(--terracotta-dark);
+  padding: 0.25rem 0.75rem;
+  border: 1px solid rgba(184, 74, 50, 0.18);
+  border-radius: var(--radius-pill);
+  margin-block-end: 0.85rem;
 }
 
 .chapter-title {
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 1.1rem + 1.2vw, 1.95rem);
+  font-size: clamp(1.6rem, 1.2rem + 1.35vw, 2.25rem);
   font-weight: 700;
-  line-height: 1.12;
+  line-height: 1.18;
   letter-spacing: -0.015em;
+  text-wrap: balance;
   margin: 0 0 0.85rem;
   color: var(--ink);
 }
 
 .chapter-lead {
-  font-size: 0.93rem;
+  font-size: 0.98rem;
   color: var(--ink-muted);
+  max-inline-size: 56ch;
+  text-wrap: pretty;
   margin: 0;
 }
 
 .chapter-body {
-  padding: clamp(1.75rem, 4vw, 3rem);
+  padding: 0;
 }
 
 .chapter-body--flush {
@@ -874,43 +961,141 @@ h1 em {
 }
 
 /* ==========================================================================
-   Chapter 01: Diagnostic & Manifesto
+   Data & Statistics Cards (Les chiffres parlent)
+   ========================================================================== */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 680px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.stat-card {
+  padding: clamp(1.5rem, 3vw, 2rem);
+  background-color: var(--paper-sheet);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+}
+
+.stat-value {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.7rem + 2vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--terracotta);
+  margin: 0 0 0.55rem;
+}
+
+.stat-card--sage .stat-value {
+  color: var(--ruelle-green);
+}
+
+.stat-text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+.stat-source {
+  padding-block-start: 0.85rem;
+  border-block-start: var(--rule-thin);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.stat-source a {
+  color: var(--ruelle-green);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(47, 93, 75, 0.35);
+}
+
+.stat-source a:hover {
+  color: var(--terracotta);
+  text-decoration-color: var(--terracotta);
+}
+
+.stat-callout {
+  margin-block-start: 1.5rem;
+  padding: 1.4rem 1.65rem;
+  background-color: var(--ruelle-tint);
+  border: 1px solid rgba(47, 93, 75, 0.2);
+  border-radius: var(--radius-card);
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.stat-callout strong {
+  color: var(--ruelle-green);
+}
+
+/* ==========================================================================
+   Manifesto & Matrix Cards (Soft Rounded Cards)
    ========================================================================== */
 
 .manifesto-lead {
-  padding: clamp(1.75rem, 4vw, 2.75rem);
-  border-block-end: var(--rule-strong);
+  padding: clamp(1.75rem, 3.5vw, 2.5rem);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-card);
   background-color: var(--paper-sheet);
+  box-shadow: var(--shadow-sm);
 }
 
 .manifesto-quote {
   margin: 0;
   padding-inline-start: 1.25rem;
-  border-inline-start: 4px solid var(--terracotta);
+  border-inline-start: 3px solid var(--terracotta);
   font-family: var(--font-display);
   font-style: italic;
   font-weight: 600;
-  font-size: clamp(1.3rem, 0.95rem + 1.4vw, 1.95rem);
-  line-height: 1.3;
+  font-size: clamp(1.22rem, 1rem + 1vw, 1.65rem);
+  line-height: 1.4;
   color: var(--ink);
+  text-wrap: pretty;
 }
 
 .manifesto-sub {
   margin: 1.25rem 0 0;
-  font-size: 1rem;
+  font-size: 1.02rem;
   color: var(--ink-muted);
-  max-inline-size: none;
+  max-inline-size: 65ch;
   text-wrap: pretty;
 }
 
 .matrix-3 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1.25rem;
 }
 
 .matrix-4 {
   display: grid;
   grid-template-columns: 1fr;
+  gap: 1.25rem;
 }
 
 @media (min-width: 720px) {
@@ -920,10 +1105,11 @@ h1 em {
 }
 
 .matrix-cell {
-  padding: 1.85rem 1.65rem;
-  border-block-end: var(--rule-thin);
-  border-inline-end: var(--rule-thin);
-  background-color: var(--paper);
+  padding: 1.75rem 1.65rem;
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-card);
+  background-color: var(--paper-sheet);
+  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -931,54 +1117,54 @@ h1 em {
 }
 
 .cell-index {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
   font-weight: 700;
   color: var(--terracotta);
-  letter-spacing: 0.05em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
-  border-block-end: var(--rule-dashed);
-  padding-block-end: 0.45rem;
 }
 
 .matrix-cell h3 {
   font-family: var(--font-display);
-  font-size: 1.25rem;
+  font-size: 1.22rem;
   font-weight: 700;
-  margin: 0.6rem 0 0.5rem;
+  line-height: 1.25;
+  text-wrap: balance;
+  margin: 0.45rem 0 0.5rem;
+  color: var(--ink);
 }
 
 .matrix-cell p {
   margin: 0;
-  font-size: 0.95rem;
+  font-size: 0.96rem;
+  line-height: 1.6;
   color: var(--ink-muted);
+  text-wrap: pretty;
 }
 
 .cell-tag {
   align-self: flex-start;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
   background-color: var(--ruelle-tint);
   color: var(--ruelle-green);
-  border: 1px solid var(--ruelle-green);
-  border-radius: var(--radius-zine);
-  padding: 0.15rem 0.45rem;
-  font-weight: 700;
+  border: 1px solid rgba(47, 93, 75, 0.2);
+  border-radius: var(--radius-pill);
+  padding: 0.22rem 0.7rem;
+  font-weight: 600;
 }
 
-/* Iconographie risographique bicolore (assets/icons.svg) */
+/* Soft Tinted Icon Badges */
 .riso-badge {
-  inline-size: 40px;
-  block-size: 40px;
+  inline-size: 42px;
+  block-size: 42px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--paper-sheet);
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
-  box-shadow: 2px 2px 0 var(--ink);
+  background-color: var(--paper);
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
   flex-shrink: 0;
   --icon-ink: var(--ink);
   --icon-accent: var(--terracotta);
@@ -1001,9 +1187,8 @@ h1 em {
 }
 
 .riso-badge--inverse {
-  background-color: var(--paper);
-  border-color: var(--paper);
-  box-shadow: 2px 2px 0 var(--depanneur-yellow);
+  background-color: var(--paper-sheet);
+  border-color: var(--paper-sheet);
   --icon-ink: var(--ink);
   --icon-accent: var(--terracotta);
   --icon-tint: var(--paper-sheet);
@@ -1020,7 +1205,7 @@ h1 em {
   display: flex;
   align-items: center;
   gap: 0.85rem;
-  margin-block: 0.75rem 0.6rem;
+  margin-block: 0.6rem 0.55rem;
 }
 
 .cell-head h3,
@@ -1058,24 +1243,33 @@ h1 em {
     --icon-highlight: CanvasText;
     --icon-tint: Canvas;
   }
+
+  .stat-card,
+  .quote-card,
+  .matrix-cell,
+  .manifesto-lead,
+  .cta-panel,
+  .org-person-pair {
+    border: 1px solid CanvasText;
+  }
 }
 
 /* Iconographie ODD (Objectifs de développement durable — ONU) */
 .odd-rail-strip {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
+  gap: 0.5rem;
   margin-block-start: 1.25rem;
   padding-block-start: 1rem;
-  border-block-start: var(--rule-dashed);
+  border-block-start: var(--rule-thin);
 }
 
 .odd-rail-icon {
   inline-size: 40px;
   block-size: 40px;
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
-  box-shadow: 2px 2px 0 var(--ink);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
   flex-shrink: 0;
 }
 
@@ -1083,7 +1277,7 @@ h1 em {
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  margin-block: 0.75rem 0.65rem;
+  margin-block: 0.6rem 0.55rem;
 }
 
 .odd-badges {
@@ -1094,11 +1288,11 @@ h1 em {
 }
 
 .odd-icon {
-  inline-size: 56px;
-  block-size: 56px;
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
-  box-shadow: 2px 2px 0 var(--ink);
+  inline-size: 52px;
+  block-size: 52px;
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
   flex-shrink: 0;
 }
 
@@ -1108,8 +1302,8 @@ h1 em {
 
 @media (max-width: 620px) {
   .odd-icon {
-    inline-size: 48px;
-    block-size: 48px;
+    inline-size: 46px;
+    block-size: 46px;
   }
 }
 
@@ -1355,32 +1549,41 @@ h1 em {
 
 .orgs-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-  border-block-end: var(--rule-strong);
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 720px) {
+  .orgs-grid {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 .org-person-pair {
   display: grid;
   grid-template-rows: 1fr auto;
-  border-inline-end: var(--rule-thin);
-  border-block-end: var(--rule-thin);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background-color: var(--paper-sheet);
+  box-shadow: var(--shadow-sm);
 }
 
 .org-person-pair .org-tile {
-  border-inline-end: 0;
+  border: 0;
   border-block-end: var(--rule-thin);
+  background-color: var(--paper-sheet);
 }
 
 .org-person-pair .person-cell {
-  border-inline-end: 0;
-  border-block-end: 0;
+  border: 0;
+  background-color: var(--paper);
 }
 
 .org-tile {
-  padding: 1.75rem;
-  border-inline-end: var(--rule-thin);
-  border-block-end: var(--rule-thin);
-  background-color: var(--paper);
+  padding: 1.65rem;
+  border: 1px solid var(--border-soft);
+  background-color: var(--paper-sheet);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1388,11 +1591,9 @@ h1 em {
 }
 
 .org-role {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
   color: var(--ruelle-green);
 }
 
@@ -1404,37 +1605,38 @@ h1 em {
 }
 
 .org-icon {
-  inline-size: 38px;
-  block-size: 38px;
+  inline-size: 40px;
+  block-size: 40px;
   object-fit: contain;
-  background-color: var(--paper-sheet);
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
-  padding: 3px;
-  box-shadow: 2px 2px 0 var(--ink);
+  background-color: var(--paper);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 4px;
   flex-shrink: 0;
 }
 
 .org-tile h3 {
   font-family: var(--font-display);
-  font-size: 1.32rem;
+  font-size: 1.28rem;
   font-weight: 700;
   margin: 0;
+  color: var(--ink);
 }
 
 .org-tile p {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.94rem;
   color: var(--ink-muted);
+  text-wrap: pretty;
 }
 
 .org-link {
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 700;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 600;
   text-decoration: none;
-  border-block-end: 1.5px solid var(--ink);
+  color: var(--ruelle-green);
+  border-block-end: 1.5px solid rgba(47, 93, 75, 0.35);
   align-self: flex-start;
   padding-block-end: 2px;
 }
@@ -1447,14 +1649,12 @@ h1 em {
 .people-roster {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-  border-block-end: var(--rule-strong);
+  gap: 1.25rem;
 }
 
 .person-cell {
-  padding: 1.5rem 1.65rem;
-  border-inline-end: var(--rule-thin);
-  border-block-end: var(--rule-thin);
-  background-color: var(--paper-sheet);
+  padding: 1.45rem 1.65rem;
+  background-color: var(--paper);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1464,7 +1664,7 @@ h1 em {
 .person-top {
   display: flex;
   align-items: center;
-  gap: 0.85rem;
+  gap: 0.9rem;
 }
 
 .person-avatar {
@@ -1472,21 +1672,20 @@ h1 em {
   block-size: 56px;
   object-fit: cover;
   object-position: center 25%;
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
+  border: 2px solid var(--paper-sheet);
+  border-radius: 50%;
   background-color: var(--paper-secondary);
-  box-shadow: 2px 2px 0 var(--ink);
+  box-shadow: var(--shadow-sm);
   flex-shrink: 0;
 }
 
 .person-monogram {
   inline-size: 46px;
   block-size: 46px;
-  border: var(--rule-strong);
-  border-radius: var(--radius-zine);
+  border: 1px solid var(--border-soft);
+  border-radius: 50%;
   background-color: var(--paper-secondary);
-  box-shadow: 2px 2px 0 var(--ink);
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-weight: 700;
   font-size: 0.85rem;
   display: inline-flex;
@@ -1498,22 +1697,24 @@ h1 em {
 .person-name {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   font-weight: 700;
+  color: var(--ink);
 }
 
 .person-affil {
   margin: 0.15rem 0 0;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--terracotta);
 }
 
 .person-bio {
-  margin: 0;
-  font-size: 0.88rem;
+  margin: 0.65rem 0 0;
+  font-size: 0.9rem;
   color: var(--ink-muted);
+  text-wrap: pretty;
 }
 
 .ecosystem-ledger {
@@ -1939,59 +2140,58 @@ textarea.form-control {
 }
 
 /* ==========================================================================
-   Footer Colophon & Montreal Cornice / Escalier Line-Art
+   Warm Forest Footer
    ========================================================================== */
 
 .site-footer {
-  background-color: var(--ink);
+  background-color: #3F5A4F;
   color: var(--paper);
-  border-block-start: var(--rule-strong);
 }
 
 .footer-grid {
   max-inline-size: var(--container-max);
   margin-inline: auto;
+  padding: 3rem 1.5rem 2.25rem;
   display: grid;
   grid-template-columns: 1fr;
-  border-inline: 1px solid rgba(243, 239, 230, 0.22);
+  gap: 2.25rem;
 }
 
 @media (min-width: 780px) {
   .footer-grid {
-    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-columns: 1.45fr 1fr 1fr;
   }
 }
 
 .footer-col {
-  padding: 2.5rem 2rem;
-  border-block-end: 1px solid rgba(243, 239, 230, 0.22);
-  border-inline-end: 1px solid rgba(243, 239, 230, 0.22);
+  padding: 0;
 }
 
 .footer-brand {
   font-family: var(--font-display);
-  font-size: 1.4rem;
-  font-weight: 800;
-  margin: 0 0 0.65rem;
-  color: var(--paper);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 0 0 0.7rem;
+  color: #FFFFFF;
 }
 
 .footer-motif-box {
-  margin-block-start: 1.1rem;
-  padding-block-start: 0.85rem;
-  border-block-start: 1px dashed rgba(243, 239, 230, 0.35);
+  margin-block-start: 1.15rem;
+  padding-block-start: 0.9rem;
+  border-block-start: 1px solid rgba(250, 247, 242, 0.18);
   display: flex;
   align-items: center;
   gap: 0.85rem;
 }
 
 .footer-col h4 {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--depanneur-yellow);
-  margin: 0 0 1rem;
+  margin: 0 0 0.95rem;
 }
 
 .footer-links {
@@ -1999,32 +2199,33 @@ textarea.form-control {
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 0.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
+  gap: 0.55rem;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
 }
 
 .footer-links a {
-  color: var(--paper);
+  color: rgba(250, 247, 242, 0.88);
   text-decoration: none;
 }
 
 .footer-links a:hover {
-  color: var(--depanneur-yellow);
+  color: #FFFFFF;
   text-decoration: underline;
 }
 
 .footer-colophon {
   max-inline-size: var(--container-max);
   margin-inline: auto;
-  padding: 1.25rem 2rem;
+  padding: 1.25rem 1.5rem 2rem;
+  border-block-start: 1px solid rgba(250, 247, 242, 0.14);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.75rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: rgba(243, 239, 230, 0.75);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: rgba(250, 247, 242, 0.74);
 }
 
 @media (pointer: coarse) {
@@ -2079,27 +2280,31 @@ textarea.form-control {
 }
 
 .cta-panel {
-  padding: clamp(2rem, 4.5vw, 3.5rem);
-  background-color: var(--paper-sheet);
+  padding: clamp(2.25rem, 5vw, 3.5rem);
+  background: linear-gradient(135deg, var(--terracotta-tint) 0%, var(--depanneur-tint) 55%, var(--ruelle-tint) 100%);
+  border: 1.5px solid rgba(179, 91, 70, 0.26);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-md);
   display: grid;
-  gap: 1.5rem;
+  gap: 1.25rem;
   justify-items: start;
 }
 
 .cta-panel h3 {
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 1.15rem + 1.3vw, 2.1rem);
+  font-size: clamp(1.5rem, 1.15rem + 1.25vw, 2.05rem);
   font-weight: 700;
   margin: 0;
   color: var(--ink);
   line-height: 1.2;
+  text-wrap: balance;
 }
 
 .cta-panel p {
   margin: 0;
   font-size: 1.02rem;
   color: var(--ink-muted);
-  max-inline-size: none;
+  max-inline-size: 62ch;
   text-wrap: pretty;
 }
 
@@ -2108,6 +2313,7 @@ textarea.form-control {
   flex-wrap: wrap;
   align-items: center;
   gap: 1rem;
+  margin-block-start: 0.25rem;
 }
 
 .btn-lg {
@@ -2175,16 +2381,16 @@ textarea.form-control {
   z-index: 1200;
   inline-size: max-content;
   max-inline-size: min(23.5rem, calc(100vw - 1.25rem));
-  padding: 1rem 2.75rem 1rem 1.15rem;
+  padding: 1.1rem 2.75rem 1.1rem 1.2rem;
   gap: 0.45rem;
   background-color: var(--paper-sheet);
   color: var(--ink);
-  border: var(--rule-strong);
+  border: 1px solid var(--border-medium);
   border-radius: var(--radius-zine);
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: var(--shadow-md);
   font-family: var(--font-sans);
-  font-size: 0.9rem;
-  line-height: 1.5;
+  font-size: 0.92rem;
+  line-height: 1.55;
   text-align: start;
   opacity: 0;
   transition-property: opacity, transform, display, overlay;
