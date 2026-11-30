@@ -107,6 +107,11 @@
       if (placeholder) el.placeholder = placeholder;
     });
 
+    document.querySelectorAll('[data-href-fr][data-href-en]').forEach((el) => {
+      const href = el.getAttribute(`data-href-${lang}`);
+      if (href) el.setAttribute('href', href);
+    });
+
     try {
       localStorage.setItem('forum_lang', lang);
     } catch (e) {
