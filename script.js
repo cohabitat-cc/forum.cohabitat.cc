@@ -29,7 +29,7 @@
 
     navMenu.querySelectorAll('.nav-links a, .btn').forEach((link) => {
       link.addEventListener('click', () => {
-        if (window.innerWidth <= 960) {
+        if (window.innerWidth <= 980) {
           navToggle.setAttribute('aria-expanded', 'false');
           navMenu.setAttribute('hidden', '');
         }
