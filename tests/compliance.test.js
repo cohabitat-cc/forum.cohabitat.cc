@@ -10,7 +10,7 @@ const HTML_PAGES = [
   'index.html',
   'professionnels.html',
   'communautes.html',
-  'programme-et-coalition.html',
+  'organisation.html',
 ];
 
 const glossairePath = fileURLToPath(URL_GLOSSAIRE_JSON);
