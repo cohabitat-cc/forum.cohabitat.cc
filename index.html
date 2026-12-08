@@ -761,6 +761,32 @@
               </a>
             </div>
           </div>
+
+          <div id="rendez-vous" class="cal-embed-panel">
+            <h3 data-fr="Prendre rendez-vous avec l'équipe" data-en="Book a Meeting with the Team">Prendre rendez-vous avec l'équipe</h3>
+            <p data-fr="Vous souhaitez devenir commanditaire, proposer une intervention ou explorer un partenariat pour le Forum ? Choisissez directement un créneau pour en discuter." data-en="Interested in sponsoring, proposing a session, or exploring a partnership for the Forum? Pick a time slot directly to connect.">
+              Vous souhaitez devenir commanditaire, proposer une intervention ou explorer un partenariat pour le Forum ? Choisissez directement un créneau pour en discuter.
+            </p>
+            <div class="cal-embed-frame">
+              <!-- Cal inline embed code begins -->
+              <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-forum-habiter-ensemble"></div>
+              <script type="text/javascript">
+                (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+                Cal("init", "forum-habiter-ensemble", {origin:"https://app.cal.com"});
+                Cal.config = Cal.config || {};
+                Cal.config.forwardQueryParams = true;
+
+                Cal.ns["forum-habiter-ensemble"]("inline", {
+                  elementOrSelector:"#my-cal-inline-forum-habiter-ensemble",
+                  config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
+                  calLink: "ricky-ng-adam-foe7ry/forum-habiter-ensemble",
+                });
+
+                Cal.ns["forum-habiter-ensemble"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+              </script>
+              <!-- Cal inline embed code ends -->
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -946,6 +972,7 @@
           <li><a href="#horaire" data-fr="Horaire" data-en="Schedule">Horaire</a></li>
           <li><a href="#financement" data-fr="Commanditaire &amp; financement" data-en="Sponsor &amp; Funding">Commanditaire &amp; financement</a></li>
           <li><a href="#odd" data-fr="Développement durable (ODD)" data-en="Sustainable Development (SDGs)">Développement durable (ODD)</a></li>
+          <li><a href="#rendez-vous" data-fr="Prendre rendez-vous" data-en="Book a Meeting">Prendre rendez-vous</a></li>
           <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScC3bzdExyLqFl7yCNSpQvRmz5WL_TJ1ysKrieBtQ_Z8rOYjg/viewform" data-href-fr="https://docs.google.com/forms/d/e/1FAIpQLScC3bzdExyLqFl7yCNSpQvRmz5WL_TJ1ysKrieBtQ_Z8rOYjg/viewform" data-href-en="https://forms.gle/G2W9rchmWjuCPLZ86" target="_blank" rel="noopener noreferrer" data-fr="Formulaire d'intérêt ↗" data-en="Interest Form ↗">Formulaire d'intérêt ↗</a></li>
         </ul>
       </div>

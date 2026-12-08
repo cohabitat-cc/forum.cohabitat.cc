@@ -1703,6 +1703,43 @@ h1 em {
   line-height: 1.55;
 }
 
+/* ==========================================================================
+   Cal.com Inline Booking Embed
+   ========================================================================== */
+
+.cal-embed-panel {
+  margin-block-start: 1.5rem;
+  background-color: var(--paper-sheet);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-card);
+  padding: clamp(1.5rem, 3vw, 2.15rem);
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: 1rem;
+}
+
+.cal-embed-panel h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  font-weight: 700;
+  margin: 0;
+  color: var(--ink);
+}
+
+.cal-embed-panel p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.cal-embed-frame {
+  width: 100%;
+  min-block-size: 560px;
+  border-radius: var(--radius-zine);
+  overflow: hidden;
+}
+
 .sponsor-badge {
   display: inline-flex;
   align-items: center;
